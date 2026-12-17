@@ -27,6 +27,9 @@
     <td width="50%"><a href="https://github.com/a00ulaziz/al-khawarizmi"><picture><source media="(prefers-color-scheme: light)" srcset="themes/khuzama/card-khawarizmi.svg"><img src="themes/neon/card-khawarizmi.svg" width="100%" alt="al-khawarizmi · الخَوَارِزْمِيّ: Arabic text and sentiment analysis"></picture></a></td>
     <td width="50%"><a href="https://github.com/a00ulaziz/spark-pipeline"><picture><source media="(prefers-color-scheme: light)" srcset="themes/khuzama/card-spark.svg"><img src="themes/neon/card-spark.svg" width="100%" alt="spark-pipeline: small data pipeline on GitHub Actions"></picture></a></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><picture><source media="(prefers-color-scheme: light)" srcset="themes/khuzama/card-rocksandy.svg"><img src="themes/neon/card-rocksandy.svg" width="50%" alt="Rock Sandy · رُوك الرَّمْلِيّ: bilingual website for a resort and camp, in progress, private"></picture></td>
+  </tr>
 </table>
 
 <p align="center">
