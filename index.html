@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-look="green">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أعمال عبدالعزيز الأحمري</title>
+<meta name="description" content="بطاقة عبدالعزيز الأحمري وسيرته وأعماله وتصاميمه في صفحة واحدة. Abdulaziz Dammas: card, CV, work and designs on one page.">
+<meta property="og:title" content="عبدالعزيز الأحمري · Abdulaziz Dammas">
+<meta property="og:description" content="رائد أعمال ومصمم إبداعي متعدد المهارات من الرياض. البطاقة والسيرة والأعمال والتصاميم.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://a00ulaziz.github.io/A00ulaziz/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://a00ulaziz.github.io/A00ulaziz/">
+<link rel="canonical" href="https://a00ulaziz.github.io/A00ulaziz/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07090A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,500;1,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one centred column that reads like his GitHub profile grown into a full page:
+   framed night-city panels, a section strip (title, line, diamond) before each part. */
+:root{
+  --bg:#0D0719; --bg-2:#150B2A; --panel:#1A0F33; --panel-2:#221342;
+  --line:rgba(255,63,164,.34); --line-soft:rgba(244,238,255,.12);
+  --accent:#FF3FA4; --accent-2:#FFB547; --cool:#4FC3FF; --live:#2BF08A;
+  --ink:#F4EEFF; --ink-2:#CFC2EA; --muted:#A796C9;
+  --glow:0 0 22px rgba(255,63,164,.28);
+  --f-ar-head:"IBM Plex Sans Arabic","Segoe UI","Tahoma",sans-serif;
+  --f-ar:"IBM Plex Sans Arabic","Segoe UI","Tahoma",sans-serif;
+  --f-en-head:"Playfair Display",Georgia,serif;
+  --f-en:"Space Grotesk","Segoe UI",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+:root[data-look="green"]{
+  --bg:#07090A; --bg-2:#0A120E; --panel:#0C1612; --panel-2:#11211A;
+  --line:rgba(57,255,136,.36); --line-soft:rgba(207,245,222,.12);
+  --accent:#39FF88; --accent-2:#B6FFD6; --cool:#4FC3FF; --live:#39FF88;
+  --ink:#EEFCF4; --ink-2:#CFF5DE; --muted:#8FAA9B;
+  --glow:0 0 22px rgba(57,255,136,.26);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-ar);font-size:17px;line-height:1.85;
+  background-image:radial-gradient(1200px 500px at 50% -10%,var(--bg-2),transparent 70%);background-repeat:no-repeat}
+html[lang="en"] body{font-family:var(--f-en);line-height:1.65}
+html[lang="ar"] .en,html[lang="en"] .ar{display:none!important}
+img,video{max-width:100%;display:block}
+a{color:var(--cool);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+.bar .wrap{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rq{height:1.72em;fill:currentColor;display:inline-block;vertical-align:middle;overflow:visible;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--accent) 45%,transparent))}
+.brand{font-size:24px;color:var(--accent);text-decoration:none;line-height:1;display:inline-flex;align-items:center;min-height:44px}
+.brand .en{font-family:var(--f-en-head);font-style:italic;font-size:22px}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:8px;flex:1}
+.nav a{color:var(--ink-2);text-decoration:none;font-size:15px;padding:8px 10px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--ink);background:var(--line-soft)}
+.tools{display:flex;gap:8px}
+.btn{font:inherit;font-size:15px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center}
+.btn:hover{background:var(--panel-2)}
+.btn.primary{background:var(--accent);color:#14091F;border-color:transparent;font-weight:600}
+:root[data-look="green"] .btn.primary{color:#03140A}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn .swatch{width:14px;height:14px;border-radius:50%;border:1px solid var(--ink-2)}
+
+/* hero */
+.hero{padding-block:22px 6px;display:grid;gap:10px}
+.hero img{width:100%;height:auto;border-radius:16px}
+.hero-line{margin:14px 0 0;font-size:clamp(18px,2.6vw,23px);color:var(--ink-2);max-width:60ch;text-wrap:balance}
+.hero-line strong{color:var(--ink);font-weight:600}
+
+/* section strip */
+section{padding-block:34px 8px}
+.strip{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(90deg,var(--panel),var(--bg-2));padding:10px 22px;margin-bottom:22px}
+.strip h2{margin:0;font-weight:700;color:var(--accent);white-space:nowrap}
+html[lang="ar"] .strip h2{font-size:30px;line-height:1}
+html[lang="en"] .strip h2{font-family:var(--f-en-head);font-style:italic;font-size:30px;line-height:1.5}
+.strip .rule{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);position:relative;min-width:30px}
+.strip .rule::after{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;background:var(--accent-2);transform:translate(-50%,-50%) rotate(45deg)}
+.strip .tag{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.lead{color:var(--ink-2);max-width:65ch;margin:0 0 18px}
+
+/* business card */
+.bcard{position:relative;border:1px solid var(--line);border-radius:20px;padding:28px;background:
+  radial-gradient(420px 220px at 12% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%),
+  linear-gradient(160deg,var(--panel-2),var(--panel) 55%,var(--bg-2));box-shadow:var(--glow);overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center}
+.bcard::after{content:"";position:absolute;inset-inline:0;bottom:0;height:5px;background:repeating-linear-gradient(90deg,var(--accent) 0 14px,var(--accent-2) 14px 28px,transparent 28px 34px);opacity:.75}
+.bcard-id{display:grid;gap:16px}
+.bcard-top{display:flex;gap:18px;align-items:center}
+.bcard-top img{width:92px;height:92px;border-radius:50%;border:2px solid var(--accent);flex:none}
+.bname{font-weight:700;font-size:clamp(26px,4.6vw,38px);line-height:1;margin:0;color:var(--ink)}
+.bname .rq,.bname-en .rq{filter:none;max-width:100%}
+.bname-en{font-family:var(--f-en-head);font-style:italic;font-size:22px;color:var(--accent-2);margin:0;line-height:1.3}
+html[lang="en"] .bname{font-family:var(--f-en-head);font-style:italic;line-height:1.3;font-size:clamp(30px,5vw,40px)}
+html[lang="en"] .bname-en{font-style:normal;font-size:22px;line-height:1}
+.brole{margin:0;color:var(--ink-2);font-size:17px}
+.bmeta{font-size:14.5px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+html[lang="en"] .bmeta{font-family:var(--f-mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--live);box-shadow:0 0 10px var(--live);display:inline-block}
+.bactions{display:flex;gap:10px;flex-wrap:wrap}
+.bcard-contact{border-inline-start:1px solid var(--line-soft);padding-inline-start:28px;display:grid;gap:14px;align-content:center}
+.ctitle{margin:0;display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:var(--ink);font-weight:600;font-size:17px}
+html[lang="en"] .ctitle{font-family:var(--f-en-head);font-style:italic;font-size:21px}
+.ctitle .handle{font-family:var(--f-mono);font-style:normal;font-weight:400;font-size:13px;color:var(--muted)}
+.icons{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,44px));gap:10px}
+.ic{display:grid;place-items:center;aspect-ratio:1;border:1px solid var(--line);border-radius:12px;background:var(--bg-2);color:var(--ink)}
+.ic svg{width:19px;height:19px;fill:currentColor}
+a.ic:hover{color:var(--accent);border-color:var(--accent);box-shadow:var(--glow)}
+.direct{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line-soft);display:grid;gap:2px}
+.direct a{display:flex;align-items:center;gap:10px;min-height:40px;color:var(--ink-2);text-decoration:none;direction:ltr;justify-content:flex-end;font-family:var(--f-en);font-size:15.5px;overflow-wrap:anywhere}
+html[lang="en"] .direct a{justify-content:flex-start;flex-direction:row}
+html[lang="ar"] .direct a{flex-direction:row-reverse;justify-content:flex-start}
+.direct a:hover{color:var(--ink)}
+.direct svg{width:18px;height:18px;flex:none;color:var(--accent)}
+.ln{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* CV */
+.cv-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:6px}
+.cv-title{margin:0;font-size:22px;font-weight:600;color:var(--ink)}
+html[lang="ar"] .cv-title{font-family:var(--f-ar-head)}
+.cv-sub{margin:2px 0 0;color:var(--accent-2);font-size:15px}
+.cv-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:26px;margin-top:18px}
+.cv h3{margin:0 0 12px;font-size:14px;color:var(--accent);font-weight:600;display:flex;align-items:center;gap:10px}
+html[lang="ar"] .cv h3{font-family:var(--f-ar-head);font-size:18px;font-weight:700}
+html[lang="en"] .cv h3{font-family:var(--f-mono);letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.cv h3::after{content:"";flex:1;height:1px;background:var(--line-soft)}
+.cv .block{margin-bottom:26px}
+.cv p{margin:0;max-width:65ch}
+.tl{list-style:none;margin:0;padding:0;border-inline-start:1px solid var(--line);display:grid;gap:22px}
+.tl>li{position:relative;padding-inline-start:22px}
+.tl>li::before{content:"";position:absolute;inset-inline-start:-5px;top:.75em;width:9px;height:9px;background:var(--accent-2);transform:rotate(45deg)}
+.job{margin:0;font-size:18px;font-weight:600;color:var(--ink);line-height:1.5}
+.job-meta{margin:2px 0 8px;color:var(--muted);font-size:14.5px}
+.job-meta b{color:var(--accent-2);font-weight:500}
+.cv ul.pts{margin:0;padding-inline-start:18px;color:var(--ink-2);display:grid;gap:4px}
+.cv ul.pts li::marker{color:var(--accent)}
+.side{display:grid;align-content:start;gap:0}
+.side .box{border:1px solid var(--line-soft);background:var(--panel);border-radius:16px;padding:18px 20px;margin-bottom:18px}
+.kv{margin:0;display:grid;gap:10px}
+.kv div{display:grid;gap:1px}
+.kv dt{color:var(--ink);font-weight:600;font-size:15.5px}
+.kv dd{margin:0;color:var(--ink-2);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink-2);direction:ltr;font-family:var(--f-en)}
+.note{font-size:14px;color:var(--muted);margin-top:8px}
+
+/* work */
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.work{border:1px solid var(--line-soft);border-radius:18px;background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+.work>img,.work>video{width:100%;height:auto;background:var(--bg-2)}
+.work .tv{aspect-ratio:580/210;object-fit:cover;object-position:50% 38%}
+.work-body{padding:16px 20px 20px;display:grid;gap:8px;flex:1;align-content:start}
+.work h3{margin:0;font-size:20px;color:var(--ink);line-height:1.5}
+html[lang="ar"] .work h3{font-family:var(--f-ar-head)}
+html[lang="en"] .work h3{font-family:var(--f-en-head);font-style:italic;font-size:23px}
+.work p{margin:0;color:var(--ink-2);font-size:16px}
+.work .role{color:var(--muted);font-size:14.5px}
+.state{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;color:var(--muted)}
+html[lang="en"] .state{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.state .dot.amber{background:var(--accent-2);box-shadow:0 0 10px var(--accent-2)}
+.work .more{margin-top:4px}
+
+/* designs */
+.sub{margin:26px 0 6px;font-size:20px;color:var(--ink);font-weight:600}
+html[lang="ar"] .sub{font-family:var(--f-ar-head)}
+html[lang="en"] .sub{font-family:var(--f-en-head);font-style:italic;font-size:23px}
+.sub+p{margin:0 0 14px;color:var(--ink-2);max-width:65ch}
+.scroller-wrap{position:relative}
+.scroller{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--accent) transparent}
+.scroller figure{margin:0;flex:0 0 min(88%,860px);scroll-snap-align:center;min-width:0}
+.scroller img{width:100%;height:auto;border-radius:14px}
+figcaption{margin-top:8px;color:var(--muted);font-size:14.5px;display:flex;justify-content:flex-start;gap:12px}
+figcaption b{color:var(--ink);font-weight:600}
+.sc-btns{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.sc-btns .btn{min-width:48px;padding-inline:10px;font-size:18px}
+html[lang="en"] .sc-btns .btn span{display:inline-block;transform:scaleX(-1)}
+.avatars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.avatars figure{margin:0}
+.avatars img{width:100%;height:auto;aspect-ratio:1;border-radius:50%;border:2px solid var(--line);object-fit:cover}
+.avatars figcaption{justify-content:center;text-align:center}
+.quiet{border:1px dashed var(--line);border-radius:16px;padding:18px 20px;color:var(--ink-2);background:var(--bg-2)}
+.quiet ul{margin:8px 0 0;padding-inline-start:18px}
+.quiet p{margin:0}
+
+/* closing */
+.closing{padding-bottom:40px}
+.closing .lead{margin-bottom:18px}
+.mark{width:100%;height:auto;border-radius:14px}
+.foot img{width:100%;border-radius:16px}
+.fine{color:var(--muted);font-size:13.5px;text-align:center;margin:16px 0 0}
+
+@media (max-width:820px){
+  body{font-size:16.5px}
+  .cv-grid,.bcard{grid-template-columns:minmax(0,1fr)}
+  .bcard-contact{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line-soft);padding-top:18px}
+  .works{grid-template-columns:minmax(0,1fr)}
+  .avatars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip{padding:8px 16px;gap:12px}
+  .strip .tag{display:none}
+  html[lang="ar"] .strip h2{font-size:26px}
+  html[lang="en"] .strip h2{font-size:25px}
+  .nav{order:3;flex-basis:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}
+  .nav a{white-space:nowrap}
+  .tools{margin-inline-start:auto}
+  .bcard{padding:22px}
+  .bcard-top img{width:72px;height:72px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media print{
+  @page{margin:14mm}
+  :root,:root[data-look="green"]{--bg:#fff;--accent:#0A6B3A;--bg-2:#fff;--panel:#fff;--panel-2:#fff;--ink:#111;--ink-2:#222;--muted:#555;--accent:#7A1F4E;--accent-2:#7A5A12;--line:#bbb;--line-soft:#ddd;--glow:none;color-scheme:light}
+  body{background:#fff;font-size:11.5pt;line-height:1.6}
+  .bar,.hero,#card,#work,#designs,.closing,.cv .btn,.strip .rule,.strip .tag{display:none!important}
+  section{padding:0}
+  .strip{border:0;background:none;padding:0;margin-bottom:6px}
+  .side .box{border:0;padding:0;background:none}
+  .cv-grid{grid-template-columns:1.7fr 1fr;gap:18px}
+  .tl>li{break-inside:avoid}
+  .print-contact{display:block!important}
+  .rq{filter:none}
+}
+.print-contact{display:none;margin:4px 0 0;font-size:10.5pt;color:#333;direction:ltr;text-align:start}
+html[lang="ar"] .print-contact{text-align:end}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="عبدالعزيز، أعلى الصفحة"><span class="ar"><span class="sr">عبدالعزيز</span><svg class="rq" viewBox="-3.5 -126 288.8 172" style="width:2.888em" aria-hidden="true" focusable="false"><path d="M41.7 -47.1Q42.4 -46.4 41.9 -45.5Q40.9 -44.2 39.9 -43Q38.9 -41.8 37.9 -40.6Q36.9 -39.4 36.4 -38.8Q35.9 -38.2 35.5 -37.6Q35 -36.9 34 -35.7Q33.7 -35.3 33.2 -35.2Q32.7 -35.2 32.3 -35.6L25.6 -41.9Q24.9 -42.6 25.5 -43.4Q27.5 -45.9 29.4 -48.3Q31.4 -50.7 33.3 -53.2Q33.6 -53.6 34.1 -53.7Q34.7 -53.8 35.1 -53.4ZM38.9 -16Q38.6 -14.3 37.3 -13.6Q36 -12.4 35 -10.7Q33.9 -9 33 -7.3Q30.2 -1.9 25.5 -0.7Q24.6 -0.5 23.7 -0.4Q22.7 -0.3 21.7 -0.3Q19.4 -0.3 16.4 -0.9Q15.4 -1.1 13.2 -1.7Q11 -2.3 8.4 -3.2Q5.8 -4 3.6 -4.8Q1.4 -5.6 0.4 -6.3Q-1.7 -8.3 1.1 -9.6Q4.5 -10.8 8.1 -11.8Q11.7 -12.7 15.6 -13.3Q23.1 -14.5 30 -16.3Q32.2 -16.9 33.7 -18.6Q34.8 -20.2 36.6 -19.8Q39.5 -19.3 38.9 -16ZM59 5.1Q58.8 5.5 58.2 5.8Q53.6 6.6 49 7.5Q44.5 8.4 39.9 9.2Q39.2 9.3 38.8 8.8Q38.3 8.2 38.7 7.5L44.3 -3.9Q44.4 -4.1 44.7 -4.2Q45 -4.4 45.2 -4.5Q49.9 -5.3 54.5 -6.2Q59 -7 63.5 -7.9Q64.2 -8.1 64.7 -7.6Q65.2 -7 64.7 -6.2ZM33.4 -10.4Q32.2 -10.4 31.4 -11.6Q30.6 -12.7 30.6 -13.9Q30.6 -15.1 31.1 -16Q31.6 -16.8 32.2 -17.6Q32.9 -19.3 34 -21Q36 -26 39.7 -28.2H39.6Q42.4 -30 46.6 -30.8Q48.6 -31.1 50.5 -31.5Q52.4 -31.8 54.3 -32.2Q56.1 -32.5 57.9 -33.1Q59.7 -33.7 60.8 -34.7Q61.4 -35.3 62.2 -34.9Q62.9 -34.5 62.8 -33.7Q62.3 -27 59.4 -22.9Q56.4 -18.7 50.6 -17.2Q48.4 -16.7 46.3 -16.2Q44.2 -15.7 42 -15.3Q40.4 -15 38.8 -14.2Q37.2 -13.3 36.1 -12.3Q35.7 -11.6 35 -11Q34.4 -10.4 33.4 -10.4ZM105.6 -47.1Q106.3 -46.4 105.8 -45.5Q104.8 -44.2 103.8 -43Q102.8 -41.8 101.8 -40.6Q100.8 -39.4 100.3 -38.8Q99.8 -38.2 99.4 -37.6Q98.9 -36.9 97.9 -35.7Q97.6 -35.3 97.1 -35.2Q96.6 -35.2 96.2 -35.6L89.5 -41.9Q88.8 -42.6 89.4 -43.4Q91.4 -45.9 93.4 -48.3Q95.3 -50.7 97.2 -53.2Q97.5 -53.6 98.1 -53.7Q98.6 -53.8 99 -53.4ZM102.8 -16Q102.5 -14.3 101.2 -13.6Q99.9 -12.4 98.9 -10.7Q97.8 -9 96.9 -7.3Q94.1 -1.9 89.4 -0.7Q88.5 -0.5 87.6 -0.4Q86.6 -0.3 85.6 -0.3Q83.3 -0.3 80.3 -0.9Q79.3 -1.1 77.1 -1.7Q74.9 -2.3 72.3 -3.2Q69.7 -4 67.5 -4.8Q65.3 -5.6 64.3 -6.3Q62.2 -8.3 65 -9.6Q68.4 -10.8 72 -11.8Q75.6 -12.7 79.5 -13.3Q87 -14.5 93.9 -16.3Q96.1 -16.9 97.6 -18.6Q98.7 -20.2 100.5 -19.8Q103.4 -19.3 102.8 -16ZM97.5 -10.4Q96.2 -10.4 95.4 -11.5Q94.6 -12.6 94.6 -13.9Q94.6 -15.1 95.1 -16Q95.6 -16.8 96.2 -17.6Q96.7 -18.4 97.2 -19.4Q97.6 -20.3 98 -21Q99.1 -22.7 100.2 -24.2Q101.4 -25.7 102.6 -26.7Q105.1 -28.9 107.1 -29.2L116.2 -30.4Q116.5 -30.5 116.7 -30.6Q116.9 -30.6 117.3 -30.7L115.8 -35.7Q115.7 -35.9 115.7 -36.4Q115.7 -37.2 116.8 -39.1Q117.9 -40.8 119.8 -43.1Q121.6 -45.4 122.9 -46.8Q124.2 -48.3 124.8 -48.7Q127.3 -49.4 130.9 -49.4H131.9Q134.2 -49.3 135.8 -48.9Q137.4 -48.5 138.3 -47.6Q140 -45.9 140 -43.7Q140 -41.7 139.2 -39.9Q138.3 -38.1 137.5 -36.8V-36.9L132.6 -29.3Q130.6 -26 126.9 -23Q123.2 -20 119.6 -18.9Q116.9 -17.9 114.3 -17.1Q111.7 -16.3 108.8 -15.5L105.9 -14.7Q104.2 -14.3 102.8 -13.7Q101.3 -13.1 100.2 -12.3Q99.7 -11.7 99.1 -11.1Q98.4 -10.4 97.5 -10.4ZM164.2 -50.9V-49.4Q164.2 -39.7 160.3 -33.2Q156.5 -26.7 150 -23.2Q146 -21.1 141.1 -19.6Q136.2 -18 130.6 -18Q128.1 -18 126 -18.4Q123.9 -18.7 122.5 -19.7Q120.2 -21.1 120.2 -24Q121.1 -27.4 122 -30.6Q123 -33.7 124.1 -36.6Q124.5 -37.4 125.2 -37.4Q125.9 -37.4 126.3 -36.5Q127 -34.3 129.3 -33.6Q131.6 -32.9 134.5 -32.9Q138.3 -32.9 142.1 -33.8Q145.8 -34.6 148.9 -35.5Q150.9 -36.2 152 -36.5Q153.1 -36.8 154.6 -37.4Q154.6 -41.7 154.4 -45.8Q154.2 -49.9 153.9 -54.3L153.5 -61.4Q153.4 -64.2 153.2 -67.1Q153 -69.9 152.8 -72.4L160.2 -84.1Q160.7 -84.9 161.5 -84.6Q162.3 -84.3 162.3 -83.5ZM172.7 -56.4 180 -68.1Q180.5 -68.8 181.3 -68.7Q182.1 -68.5 182.2 -67.6L185 -26.1L177.6 -14.5Q177.2 -13.8 176.4 -14Q175.6 -14.1 175.5 -15ZM213 -18.2Q214.4 -18.2 215.1 -17.4Q215.8 -16.5 215.8 -15.4Q215.8 -12.7 213.9 -11.9Q212.3 -10.7 211 -8.8Q209.6 -6.8 208.3 -5Q207 -3.1 205.3 -1.9Q203.9 -0.9 202.5 -0.5Q201 0 198.9 0Q194.6 0 191.1 -1.4Q187.6 -2.8 184 -4.3Q180.9 -5.7 179 -6.7Q177 -7.7 176.4 -8.2Q175.8 -8.8 175.8 -9.5Q175.8 -10.3 176.4 -10.8Q176.9 -11.2 177.6 -11.4Q180.8 -12.2 184.7 -12.8Q188.5 -13.4 192.2 -13.6Q195.7 -13.8 199.6 -14.3Q203.5 -14.8 206.8 -15.3Q209.2 -15.8 210.9 -17.3Q211.8 -18.2 213 -18.2ZM238 9.1Q238.7 9.8 238.2 10.7Q237.2 12 236.2 13.2Q235.2 14.4 234.2 15.6Q233.2 16.8 232.7 17.4Q232.2 18 231.8 18.6Q231.3 19.3 230.3 20.5Q230 20.9 229.5 20.9Q229 21 228.6 20.6L221.9 14.3Q221.2 13.6 221.8 12.8Q223.8 10.3 225.8 7.9Q227.7 5.5 229.6 3Q229.9 2.6 230.5 2.5Q231 2.4 231.4 2.8ZM241.6 -27.9Q242.5 -27.9 242.8 -27.5Q243 -27 243 -26.1Q243 -25.8 242.9 -25.6Q242.9 -25.4 242.9 -25.2Q242.9 -24.8 242.8 -24.7Q241.3 -20.3 239.2 -16.1Q237.1 -11.9 235.1 -7.9Q234.3 -6.5 232.6 -6.5Q231.5 -6.7 231.2 -7.6Q228.4 -6.7 225 -5.7Q221.6 -4.7 218 -4.7Q213.9 -4.7 211.7 -7.1Q209.4 -9.4 209.4 -13.1Q209.4 -15.6 210.1 -17.7Q210.7 -19.8 211.4 -21.6Q212 -23 212.7 -24.2Q213.4 -25.4 214.3 -26.4Q215.1 -27 215.5 -27Q216.8 -27 216.8 -25.5V-25.2Q216.8 -24.2 217 -23.3Q217.2 -22.4 217.5 -21.6Q218 -20.2 219.2 -19.9Q220.5 -19.5 222.3 -19.5Q225.2 -19.5 228.3 -20.1Q231.4 -20.8 233.6 -21.5Q236.2 -22.3 237.8 -23.4Q239.3 -24.5 240.2 -26.8Q240.4 -27.2 240.8 -27.6Q241.2 -27.9 241.6 -27.9ZM280.9 -33.6Q282.3 -33.6 282.3 -32Q282.3 -31.4 281.9 -30.5Q281.2 -28.4 280.1 -26.1Q279 -23.7 278.1 -21.7L277.4 -20.2L276.8 -19.6Q271.9 -16.9 266.5 -14.9Q261.1 -12.8 255 -11.4Q249.6 -10.1 244.3 -8.9Q239 -7.7 233.6 -6.6Q232.9 -6.5 232.5 -6.9Q232.1 -7.3 232.2 -8L234.5 -20.5Q234.7 -21.3 235.5 -21.5Q240.7 -22.3 245 -22.9Q249.3 -23.4 253.4 -24.4Q252.9 -25.7 252.6 -27.2Q252.2 -28.7 252.2 -30.5Q252.2 -30.9 252.3 -31.2Q252.4 -36.3 254.1 -40.8Q255.8 -45.3 258.2 -48.3Q261.1 -51.8 264.8 -51.8Q267.1 -51.7 269.2 -51.2Q271.3 -50.8 274.4 -50.1Q274.9 -50 275.2 -49.6Q275.5 -49.1 275.3 -48.5L271.2 -36Q270.8 -35 269.8 -35.3Q267.7 -35.9 265.6 -36.4Q263.5 -36.9 261.4 -37.1Q262.2 -34.5 263.6 -32.4Q265 -30.3 266.8 -28.7Q270 -28.9 272.2 -29.9Q274.5 -30.9 276.7 -31.9Q277.5 -32.3 278.4 -32.7Q279.2 -33 280 -33.3Q280.3 -33.6 280.4 -33.6Z"/></svg></span><span class="en" lang="en">Abdulaziz</span></a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#card"><span class="ar">البطاقة</span><span class="en" lang="en">Card</span></a>
+      <a href="#cv"><span class="ar">السيرة</span><span class="en" lang="en">CV</span></a>
+      <a href="#work"><span class="ar">الأعمال</span><span class="en" lang="en">Work</span></a>
+      <a href="#designs"><span class="ar">التصاميم</span><span class="en" lang="en">Designs</span></a>
+      <a href="#contact"><span class="ar">تواصل</span><span class="en" lang="en">Contact</span></a>
+    </nav>
+    <div class="tools">
+      <button class="btn" id="lookBtn" type="button"><span class="swatch" id="lookSwatch" aria-hidden="true"></span><span class="ar" id="lookAr">نيون الليل</span><span class="en" lang="en" id="lookEn">Neon night</span></button>
+      <button class="btn" id="langBtn" type="button"><span class="ar" lang="en">English</span><span class="en" lang="ar">العربية</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <img data-a="header.svg" src="assets/green/header.svg" width="1200" height="420" alt="عبدالعزيز · Abdulaziz Dammas · @A00ulaziz: الاسم بخط الرقعة فوق أبراج الرياض ليلاً">
+    <img data-a="typing.svg" src="assets/green/typing.svg" width="1200" height="64" alt="أُصَمِّمُ وَأَبْنِي بِالعَرَبِيَّةِ أَوَّلًا · I design and build in Arabic first">
+    <p class="hero-line ar">أنا <strong>عبدالعزيز الأحمري</strong> من الرياض. رائد أعمال ومصمم إبداعي متعدد المهارات، أبني الفكرة من الهوية البصرية إلى الموقع والتطبيق. هنا بطاقتي وسيرتي وأعمالي وتصاميمي.</p>
+    <p class="hero-line en" lang="en">I'm <strong>Abdulaziz Dammas</strong> from Riyadh. An entrepreneur and multidisciplinary creative designer who takes an idea from visual identity to website and app. This page holds my card, CV, work and designs.</p>
+  </div>
+
+  <!-- CARD -->
+  <section id="card" class="wrap" aria-labelledby="h-card">
+    <div class="strip">
+      <h2 id="h-card"><span class="ar"><span class="sr">بطاقتي</span><svg class="rq" viewBox="-3.5 -126 192.4 172" style="width:1.924em" aria-hidden="true" focusable="false"><path d="M30.5 13Q30.3 13.4 29.7 13.7Q25.1 14.5 20.6 15.4Q16 16.3 11.4 17.1Q10.7 17.2 10.2 16.7Q9.8 16.1 10.2 15.4L15.8 4Q15.9 3.8 16.2 3.7Q16.5 3.5 16.7 3.4Q21.4 2.6 26 1.8Q30.5 0.9 35 0Q35.7 -0.2 36.2 0.4Q36.7 0.9 36.2 1.7ZM7.1 -26.1Q7.1 -22.2 9.2 -19.9Q11.2 -17.6 14.6 -16.6Q18 -15.6 22.2 -15.6Q24.2 -15.6 26.1 -15.8Q28 -16 29.6 -16.3Q39.1 -18 46.9 -22.4Q42.7 -23.3 39.5 -25.1Q36.2 -26.9 35.1 -30.6Q34.8 -31.5 34.8 -32.7Q34.8 -35.3 35.7 -37.5Q36.6 -39.7 37.5 -41.6Q38 -42.6 38.5 -43.5Q39 -44.5 39.5 -45.5Q39.9 -46.2 40.7 -46.1Q41.5 -46 41.7 -45.2Q43 -41.2 46.9 -39.5Q50.7 -37.7 55.1 -36.9Q57.7 -36.5 59.4 -34.7Q61.1 -32.9 61.1 -30.2Q61.1 -28.7 60.5 -27.1Q59.8 -25.4 58.6 -23.4Q55.8 -19.1 51.6 -15.4Q47.4 -11.7 42.9 -8.8Q41.3 -7.8 39.5 -6.8Q37.7 -5.8 35.9 -4.9Q32.7 -3.3 29 -2.1Q25.2 -0.8 21.2 -0.2Q20.3 -0.1 19.4 -0.1Q18.5 0 17.5 0Q12.9 0 9.1 -1.7Q5.2 -3.4 2.8 -6.3Q0.3 -9.2 -0.2 -12.8Q-0.5 -14.8 -0.5 -16.9Q-0.5 -21.6 0.7 -25.4Q1.8 -29.2 3.2 -32.7Q4.5 -35.9 6.2 -38.9Q8 -41.9 9.6 -44.6Q10.4 -45.9 11.1 -47Q11.8 -48 12.5 -48.9Q13.1 -49.5 13.7 -49.5Q14.2 -49.5 14.8 -49.2Q15.3 -48.9 15.3 -47.9Q15.3 -47.6 15.2 -47.4Q15.2 -47.2 15.1 -47Q13.4 -43.4 11.4 -39.8Q9.5 -36.2 8.1 -32.1Q7.7 -30.8 7.4 -29.3Q7.1 -27.8 7.1 -26.1ZM69.1 -80.6Q68.9 -80.2 68.3 -79.9Q63.7 -79.1 59.2 -78.2Q54.6 -77.3 50 -76.5Q49.3 -76.4 48.9 -77Q48.4 -77.5 48.8 -78.2L54.4 -89.6Q54.5 -89.8 54.8 -89.9Q55.1 -90.1 55.3 -90.2Q60 -91 64.6 -91.8Q69.1 -92.7 73.6 -93.6Q74.3 -93.8 74.8 -93.2Q75.3 -92.7 74.8 -91.9ZM56.7 -50.4Q55.9 -50.4 55.6 -50.2Q53.5 -49.5 51.5 -48.1Q49.5 -46.7 47.6 -44.8Q44 -41.2 41 -37Q40.8 -36.8 40.5 -36.6Q40.2 -36.4 39.7 -36.5L37.7 -37.2Q37.3 -37.4 37.1 -37.8Q36.8 -38.2 36.9 -38.7Q38 -42.2 39.5 -45.2Q41.1 -48.3 43.1 -51.1Q44.6 -53.1 46.4 -55.2Q48.1 -57.4 49.9 -59.1Q55.1 -64.1 61.9 -64.7Q64.2 -65 65.8 -64.2Q66.9 -63.5 67.6 -62.5Q68.3 -61.6 69 -60.5L71.9 -61Q72.5 -61.1 73 -60.6Q73.4 -60.1 73.2 -59.4L72.7 -58.2L67.2 -46.3Q66.9 -45.8 66.4 -45.6L64.3 -45.2Q61 -45.2 60 -48.2Q59.6 -49 58.7 -49.7Q57.8 -50.4 56.7 -50.4ZM99.4 -107Q99.2 -106.6 98.6 -106.3Q94 -105.5 89.5 -104.6Q84.9 -103.7 80.3 -102.9Q79.6 -102.8 79.2 -103.4Q78.7 -103.9 79.1 -104.6L84.7 -116Q84.8 -116.2 85.1 -116.3Q85.4 -116.5 85.6 -116.6Q90.3 -117.4 94.8 -118.2Q99.4 -119.1 103.9 -120Q104.6 -120.2 105.1 -119.7Q105.6 -119.1 105.1 -118.3ZM86.7 -70.3Q84.3 -70.3 82.7 -71.5Q81.1 -72.6 81.1 -75.1Q81.1 -77.3 82 -78.8Q83.7 -81.9 85.2 -85Q86.6 -88 88.6 -90.8Q90.5 -93.3 92.7 -93.3Q93.6 -93.3 94.2 -93Q94.9 -92.6 95.5 -92.2Q98.4 -90.1 100.5 -86.3Q102.6 -82.5 102.6 -77.8Q102.6 -76.2 102.3 -74.7Q102.1 -73.1 101.7 -71.7Q100.7 -67.8 99.2 -64.5Q97.7 -61.1 95.4 -58.6V-58.7Q93.3 -56.3 91 -54.5Q88.7 -52.7 86.3 -51.4Q81.5 -48.9 66.8 -45.7Q66.1 -45.6 65.7 -46Q65.3 -46.4 65.4 -47.1L67.6 -59.5Q67.6 -60.2 68.5 -60.4Q73.7 -61.5 77.8 -62.6Q82 -63.6 85.2 -64.6Q88.4 -65.6 90.7 -66.5Q92.9 -67.4 94.2 -68.2L93.4 -70.8Q93.2 -71.5 93 -72Q92.8 -72.4 92.8 -72.6Q91.8 -71.8 90.2 -71.1Q88.6 -70.3 86.7 -70.3ZM111.3 -56.5 117.6 -68.1Q118 -68.9 118.9 -68.7Q119.7 -68.5 119.8 -67.7L123.5 -12.4L117.4 -0.6Q117 0.1 116.1 0Q115.2 -0.1 115.2 -1.1ZM117.4 -13.8Q117.6 -14.6 118.4 -14.8Q123.3 -15.2 127.2 -15.6Q131.1 -16 134.8 -16.7Q135.6 -17.7 136.4 -18.6V-18.8L134.3 -50.2L141.6 -61.9Q142.1 -62.7 142.9 -62.5Q143.7 -62.2 143.8 -61.3L145.8 -30L143.5 -26.3Q147.6 -30.5 152.2 -34.9Q153.6 -36.1 156.2 -37.2Q158.8 -38.4 161.8 -38.4Q165.5 -38.4 167.7 -35.7Q169.7 -33.3 169.7 -30.5Q169.7 -28.4 168.7 -26.7V-26.8Q166.1 -21.9 162.9 -17.8Q159.7 -13.7 155.1 -10.7Q149.8 -7.3 142.7 -5.2Q136.6 -3.4 130.3 -2.1Q124 -0.7 117.2 -0.1Q117 0 116.4 0Q115.9 0 115.6 -0.5Q115.2 -0.9 115.3 -1.4ZM157.6 -22.6Q157.3 -23.8 156.1 -24.6Q154.9 -25.4 153.2 -25.4Q152.1 -25.4 151.2 -24.9Q148.8 -23.6 146.8 -21.8Q144.7 -20 142.8 -18.1Q146.9 -18.9 150.6 -20Q154.3 -21 157.6 -22.6ZM177.4 26.8Q178.1 27.5 177.6 28.4Q176.6 29.7 175.6 30.9Q174.6 32.1 173.6 33.3Q172.6 34.5 172.1 35.1Q171.6 35.7 171.2 36.4Q170.7 37 169.7 38.2Q169.4 38.6 168.9 38.7Q168.4 38.7 168 38.3L161.3 32Q160.6 31.3 161.2 30.5Q163.2 28 165.2 25.6Q167.1 23.2 169 20.7Q169.3 20.3 169.9 20.2Q170.4 20.1 170.8 20.5ZM134.7 -0.7Q134.7 2.5 136.8 3.8Q139 5.1 142.2 5.1Q145.1 5.1 147.6 4.6Q150.1 4.1 152.5 3.6Q153.9 3.3 155.2 3Q156.5 2.7 157.8 2.3Q164.8 0.6 170.6 -2.2L176 -4.9Q176 -5.7 175.8 -6.8Q175.5 -7.8 175.1 -9.2Q174.6 -10.9 174.1 -12.5Q173.7 -14 173.1 -15.5Q172.9 -16 173.2 -16.5L180.7 -27.4Q181.2 -28.1 181.9 -28.1Q182.6 -28 182.8 -27.2L185.1 -20Q185.5 -18.7 185.7 -17.4Q185.9 -16.1 185.9 -14.5Q185.9 -10.2 184.1 -5.6Q182.2 -1 179.7 1.9Q175.2 7.1 168.8 10.8Q162.4 14.5 155.1 16.8Q153.3 17.4 151.5 17.8Q149.7 18.2 147.9 18.6Q143.3 19.5 139.2 19.5Q133.2 19.5 129.6 17.5Q126 15.5 126 9.5Q126 8 126.3 6.1Q126.7 4.2 127 3Q128.6 -2.1 131.1 -6.5Q133.5 -10.8 136.2 -14.7Q136.4 -14.9 136.7 -15Q136.9 -15.1 137.3 -15.1Q137.6 -15.1 138 -14.9L137.9 -15Q138.9 -14.7 138.9 -13.6Q138.9 -13.2 138.8 -13Q136.7 -9 135.7 -5.9Q134.7 -2.7 134.7 -0.7Z"/></svg></span><span class="en" lang="en">My card</span></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="tag" aria-hidden="true">@A00ulaziz</span>
+    </div>
+    <div class="bcard">
+      <div class="bcard-id">
+        <div class="bcard-top">
+          <img data-a="avatar.svg" src="assets/green/avatar.svg" width="92" height="92" alt="">
+          <div>
+            <p class="bname"><span class="ar"><span class="sr">عبدالعزيز الأحمري</span><svg class="rq" viewBox="-3.5 -126 587.5 172" style="width:5.875em" aria-hidden="true" focusable="false"><path d="M33.1 12.6Q32.9 13 32.3 13.3Q27.7 14.1 23.2 15Q18.6 15.9 14 16.7Q13.3 16.8 12.9 16.2Q12.4 15.7 12.8 15L18.4 3.6Q18.5 3.4 18.8 3.3Q19.1 3.1 19.3 3Q24 2.2 28.6 1.4Q33.1 0.5 37.6 -0.4Q38.3 -0.6 38.8 -0Q39.3 0.5 38.8 1.3ZM57.3 -57.2Q57.3 -56.9 57.2 -56.8Q57.2 -56.6 57.1 -56.3Q55.9 -53.8 54.9 -51Q53.8 -48.2 52.4 -45.9Q52.1 -45.4 51.6 -45.5Q51.1 -45.5 50.5 -45.5H49.9Q48.7 -45.5 47.5 -45.1Q46.6 -44.7 45.4 -43.9Q44.1 -43.1 44.1 -42.1Q44.1 -41.7 44.4 -41.4Q44.6 -41.1 44.7 -40.8Q45.6 -39.6 47.4 -38.9Q49.2 -38.2 51.1 -37.7Q52 -37.4 53 -37.2Q54.1 -37.1 55.1 -36.9Q57.7 -36.5 59.4 -34.7Q61.1 -32.9 61.1 -30.2Q61.1 -28.7 60.5 -27.1Q59.8 -25.4 58.6 -23.4Q55.8 -19.1 51.6 -15.4Q47.4 -11.7 42.9 -8.8Q41.3 -7.8 39.5 -6.8Q37.7 -5.8 35.9 -4.9Q32.7 -3.3 29 -2.1Q25.2 -0.8 21.2 -0.2Q20.3 -0.1 19.4 -0.1Q18.5 0 17.5 0Q12.9 0 9.1 -1.7Q5.2 -3.4 2.8 -6.3Q0.3 -9.2 -0.2 -12.8Q-0.5 -14.8 -0.5 -16.9Q-0.5 -21.6 0.7 -25.4Q1.8 -29.2 3.2 -32.7Q4.5 -35.9 6.2 -38.9Q8 -41.9 9.6 -44.6Q10.4 -45.9 11.1 -47Q11.8 -48 12.5 -48.9Q13.6 -50 14.5 -49.5Q15.3 -48.9 15.3 -47.9Q15.3 -47.6 15.2 -47.4Q15.2 -47.2 15.1 -47Q13.4 -43.4 11.4 -39.8Q9.5 -36.2 8.1 -32.1Q7.7 -30.8 7.4 -29.3Q7.1 -27.8 7.1 -26.1Q7.1 -22.2 9.2 -19.9Q11.2 -17.6 14.6 -16.6Q18 -15.6 22.2 -15.6Q24.2 -15.6 26.1 -15.8Q28 -16 29.6 -16.3Q39.1 -18 46.9 -22.4Q42.7 -23.3 39.5 -25.1Q36.2 -26.9 35.1 -30.6Q34.8 -31.7 34.8 -32.9Q34.8 -35.3 36.1 -38.5Q37.4 -41.7 39.3 -44.9Q41.2 -48.1 43 -50.6Q44.8 -53.1 45.8 -54.1Q46.6 -54.9 47.5 -55.6Q48.3 -56.3 49.3 -57Q51.4 -58.7 54.6 -59Q55.3 -59 56.3 -58.8Q57.3 -58.5 57.3 -57.2ZM100.4 -16Q100.1 -14.3 98.8 -13.6Q97.5 -12.4 96.5 -10.7Q95.4 -9 94.5 -7.3Q91.7 -1.9 87 -0.7Q86.1 -0.5 85.2 -0.4Q84.2 -0.3 83.2 -0.3Q80.9 -0.3 77.9 -0.9Q76.9 -1.1 74.7 -1.7Q72.5 -2.3 69.9 -3.2Q67.3 -4 65.1 -4.8Q62.9 -5.6 61.9 -6.3Q59.8 -8.3 62.6 -9.6Q66 -10.8 69.6 -11.8Q73.2 -12.7 77.1 -13.3Q84.6 -14.5 91.5 -16.3Q93.7 -16.9 95.2 -18.6Q96.3 -20.2 98.1 -19.8Q101 -19.3 100.4 -16ZM95.9 -11.4Q94.6 -11.4 93.9 -12.5Q93.1 -13.6 93.1 -14.9Q93.1 -16.1 93.6 -17Q94 -17.8 94.7 -18.6Q96.2 -21.8 98.5 -25Q100.8 -28.2 103.8 -29.7Q106.2 -30.9 108.9 -31.7Q111.6 -32.5 114.3 -33.4Q115.2 -35.5 116.2 -38.4Q117.2 -41.2 118.4 -44Q119.5 -46.7 120.7 -48.4Q122.1 -50.2 123.8 -50.4Q125.1 -50.8 128.2 -50.8H129.3Q132.2 -50.8 134.1 -49.7Q135.9 -48.5 135.3 -45.5Q133.5 -36.5 128.2 -29.9Q123 -23.2 115.1 -20.1Q112.9 -19.2 110.6 -18.5Q108.2 -17.8 105.8 -17.3H105.9Q101.6 -15.9 98.7 -13.3Q98.2 -12.7 97.5 -12.1Q96.8 -11.4 95.9 -11.4ZM165 -100.4Q169.2 -100.4 172.5 -99Q175.8 -97.5 175.8 -93.4Q175.8 -91.6 175.5 -89.8Q175.1 -88 174.5 -86.1Q171.7 -78.1 166 -72Q160.2 -65.8 152.5 -62.5L143.3 -58.6Q140.4 -57.3 137.2 -56.4Q133.9 -55.4 131.3 -53.7Q126.7 -51 125.4 -47.4Q125 -46.5 124.2 -46.7L122.2 -46.9Q121.7 -47 121.3 -47.5Q120.9 -47.9 121.2 -48.5L123.8 -55.8Q125.1 -59.8 128.1 -64.1Q131.3 -68.5 144.3 -72.8Q143.7 -74.5 143.4 -76.2Q143 -78 143 -80.1Q143 -85.7 145.2 -90.1Q147.5 -94.5 150.3 -96.5Q152.9 -98.2 156.8 -99.3Q160.7 -100.4 165 -100.4ZM151.5 -83.9Q153.1 -80.2 155.3 -77Q158.2 -78.3 161.2 -80Q164.2 -81.7 166.4 -83.6Q165.1 -85.8 161.4 -85.8Q159.8 -85.8 157.8 -85.5Q155.7 -85.1 154.5 -84.9Q152.4 -84.4 151.5 -83.9ZM211.7 -82.4Q211.2 -81.3 210.3 -80.7Q209.4 -80.1 208.3 -79.5Q208.1 -79.4 208 -79.3Q207.8 -79.2 207.6 -79Q208.1 -78.7 208.9 -78.5Q209.7 -78.3 210.2 -78.1Q211.5 -77.6 212.4 -76.6Q213.3 -75.6 213.3 -74.2Q213.3 -72.9 212.9 -72.1Q211.9 -69.6 209.3 -67.5Q206.6 -65.3 203.5 -64.8Q202.2 -64.7 201 -64.5Q199.8 -64.2 198.5 -64Q197.6 -63.9 197.3 -64.9Q196.9 -65.9 197.8 -66.3L199.9 -67.2Q201.3 -67.9 202.9 -68.6Q204.5 -69.2 205.8 -69.9Q205.3 -70.4 204.7 -70.6Q204 -70.8 203.4 -71.2Q201 -72.6 201 -74.9Q201 -76.4 202.1 -78.2Q203.2 -80.1 204.7 -81.8Q206.1 -83.4 206.9 -84.3Q208.4 -86 209.4 -86.8Q210.3 -87.5 212.2 -88.4Q213 -88.8 213.6 -88.2Q214.1 -87.6 213.8 -86.8ZM211.5 -15.1Q211.1 -14.4 210.2 -14.5Q209.3 -14.6 209.2 -15.5L205.8 -44.8L212.3 -56.8Q212.7 -57.6 213.6 -57.4Q214.4 -57.1 214.5 -56.3L215.9 -45.7Q216.6 -41.2 217.2 -36.2Q217.7 -31.1 218.1 -26.3ZM232.5 -30.6Q232 -34.8 231.4 -39.2Q230.7 -43.6 229.9 -47.6L232.3 -52.6Q233.2 -54.3 234 -56.1Q234.8 -57.8 235.6 -59.6Q236 -60.4 236.9 -60.3Q237.7 -60.2 237.9 -59.4Q238.8 -55.7 239.6 -52.1Q240.3 -48.4 240.8 -44.3Q240.5 -30.3 232.5 -19.6Q226.7 -12 218 -7Q209.3 -2.1 197 -1Q192.9 -0.7 188.8 -0.5Q184.7 -0.3 180.4 -0.2L177.1 0Q174.9 0 174.9 -1.5Q174.9 -2.1 175.3 -2.5Q175.7 -2.9 176.1 -3.2Q179.1 -4.6 182.6 -5.8Q186 -7 189.1 -8.3L209.9 -17.4L211.9 -18.4Q217.2 -20.7 222.3 -23.4Q227.4 -26.1 231.5 -29.7Q231.8 -29.9 232.1 -30.2Q232.3 -30.4 232.5 -30.6ZM249.6 -56.4 256.9 -68.1Q257.4 -68.8 258.2 -68.7Q259 -68.5 259.1 -67.6L261.9 -26.1L254.5 -14.5Q254.1 -13.8 253.3 -14Q252.5 -14.1 252.4 -15ZM340.4 -47.1Q341.1 -46.4 340.6 -45.5Q339.6 -44.2 338.6 -43Q337.6 -41.8 336.6 -40.6Q335.6 -39.4 335.1 -38.8Q334.6 -38.2 334.2 -37.6Q333.7 -36.9 332.7 -35.7Q332.4 -35.3 331.9 -35.2Q331.4 -35.2 331 -35.6L324.3 -41.9Q323.6 -42.6 324.2 -43.4Q326.2 -45.9 328.2 -48.3Q330.1 -50.7 332 -53.2Q332.3 -53.6 332.9 -53.7Q333.4 -53.8 333.8 -53.4ZM337.6 -16Q337.3 -14.3 336 -13.6Q334.7 -12.4 333.6 -10.7Q332.6 -9 331.7 -7.3Q328.9 -1.9 324.2 -0.7Q323.3 -0.5 322.4 -0.4Q321.4 -0.3 320.4 -0.3Q318.1 -0.3 315.1 -0.9Q314.1 -1.1 311.9 -1.7Q309.7 -2.3 307.1 -3.2Q304.5 -4 302.3 -4.8Q300.1 -5.6 299.1 -6.3Q297 -8.3 299.8 -9.6Q303.2 -10.8 306.8 -11.8Q310.4 -12.7 314.3 -13.3Q321.8 -14.5 328.7 -16.3Q330.9 -16.9 332.4 -18.6Q333.5 -20.2 335.3 -19.8Q338.2 -19.3 337.6 -16ZM357.7 5.1Q357.5 5.5 356.9 5.8Q352.3 6.6 347.8 7.5Q343.2 8.4 338.6 9.2Q337.9 9.3 337.4 8.8Q337 8.2 337.4 7.5L343 -3.9Q343.1 -4.1 343.4 -4.2Q343.7 -4.4 343.9 -4.5Q348.6 -5.3 353.1 -6.2Q357.7 -7 362.2 -7.9Q362.9 -8.1 363.4 -7.6Q363.9 -7 363.4 -6.2ZM332.1 -10.4Q330.9 -10.4 330.1 -11.6Q329.3 -12.7 329.3 -13.9Q329.3 -15.1 329.8 -16Q330.3 -16.8 330.9 -17.6Q331.6 -19.3 332.7 -21Q334.7 -26 338.4 -28.2H338.3Q341.1 -30 345.3 -30.8Q347.3 -31.1 349.2 -31.5Q351.1 -31.8 353 -32.2Q354.8 -32.5 356.6 -33.1Q358.4 -33.7 359.5 -34.7Q360.1 -35.3 360.9 -34.9Q361.6 -34.5 361.5 -33.7Q361 -27 358.1 -22.9Q355.1 -18.7 349.3 -17.2Q347.1 -16.7 345 -16.2Q342.9 -15.7 340.7 -15.3Q339.1 -15 337.5 -14.2Q335.9 -13.3 334.8 -12.3Q334.4 -11.6 333.8 -11Q333.1 -10.4 332.1 -10.4ZM404.3 -47.1Q405 -46.4 404.5 -45.5Q403.5 -44.2 402.5 -43Q401.5 -41.8 400.5 -40.6Q399.5 -39.4 399 -38.8Q398.5 -38.2 398.1 -37.6Q397.6 -36.9 396.6 -35.7Q396.3 -35.3 395.8 -35.2Q395.3 -35.2 394.9 -35.6L388.2 -41.9Q387.5 -42.6 388.1 -43.4Q390.1 -45.9 392.1 -48.3Q394 -50.7 395.9 -53.2Q396.2 -53.6 396.8 -53.7Q397.3 -53.8 397.7 -53.4ZM401.5 -16Q401.2 -14.3 399.9 -13.6Q398.6 -12.4 397.6 -10.7Q396.5 -9 395.6 -7.3Q392.8 -1.9 388.1 -0.7Q387.2 -0.5 386.2 -0.4Q385.3 -0.3 384.3 -0.3Q382 -0.3 379 -0.9Q378 -1.1 375.8 -1.7Q373.6 -2.3 371 -3.2Q368.4 -4 366.2 -4.8Q364 -5.6 363 -6.3Q360.9 -8.3 363.7 -9.6Q367.1 -10.8 370.7 -11.8Q374.3 -12.7 378.2 -13.3Q385.7 -14.5 392.6 -16.3Q394.8 -16.9 396.3 -18.6Q397.4 -20.2 399.2 -19.8Q402.1 -19.3 401.5 -16ZM396.2 -10.4Q394.9 -10.4 394.1 -11.5Q393.3 -12.6 393.3 -13.9Q393.3 -15.1 393.8 -16Q394.3 -16.8 394.9 -17.6Q395.4 -18.4 395.9 -19.4Q396.3 -20.3 396.7 -21Q397.8 -22.7 399 -24.2Q400.1 -25.7 401.3 -26.7Q403.8 -28.9 405.8 -29.2L414.9 -30.4Q415.2 -30.5 415.4 -30.6Q415.6 -30.6 416 -30.7L414.5 -35.7Q414.4 -35.9 414.4 -36.4Q414.4 -37.2 415.5 -39.1Q416.6 -40.8 418.5 -43.1Q420.3 -45.4 421.6 -46.8Q422.9 -48.3 423.5 -48.7Q426 -49.4 429.6 -49.4H430.6Q432.9 -49.3 434.5 -48.9Q436.1 -48.5 437 -47.6Q438.7 -45.9 438.7 -43.7Q438.7 -41.7 437.9 -39.9Q437 -38.1 436.2 -36.8V-36.9L431.3 -29.3Q429.3 -26 425.6 -23Q421.9 -20 418.3 -18.9Q415.6 -17.9 413 -17.1Q410.4 -16.3 407.5 -15.5L404.6 -14.7Q402.9 -14.3 401.5 -13.7Q400 -13.1 398.9 -12.3Q398.4 -11.7 397.8 -11.1Q397.1 -10.4 396.2 -10.4ZM462.9 -50.9V-49.4Q462.9 -39.7 459.1 -33.2Q455.2 -26.7 448.7 -23.2Q444.7 -21.1 439.8 -19.6Q434.9 -18 429.3 -18Q426.8 -18 424.7 -18.4Q422.6 -18.7 421.2 -19.7Q418.9 -21.1 418.9 -24Q419.8 -27.4 420.8 -30.6Q421.7 -33.7 422.8 -36.6Q423.2 -37.4 423.9 -37.4Q424.6 -37.4 425 -36.5Q425.7 -34.3 428 -33.6Q430.3 -32.9 433.2 -32.9Q437 -32.9 440.8 -33.8Q444.5 -34.6 447.6 -35.5Q449.6 -36.2 450.7 -36.5Q451.8 -36.8 453.3 -37.4Q453.3 -41.7 453.1 -45.8Q452.9 -49.9 452.6 -54.3L452.2 -61.4Q452.1 -64.2 451.9 -67.1Q451.7 -69.9 451.5 -72.4L458.9 -84.1Q459.4 -84.9 460.2 -84.6Q461 -84.3 461 -83.5ZM471.4 -56.4 478.7 -68.1Q479.2 -68.8 480 -68.7Q480.8 -68.5 480.9 -67.6L483.7 -26.1L476.3 -14.5Q475.9 -13.8 475.1 -14Q474.3 -14.1 474.2 -15ZM511.7 -18.2Q513.1 -18.2 513.8 -17.4Q514.5 -16.5 514.5 -15.4Q514.5 -12.7 512.6 -11.9Q511 -10.7 509.6 -8.8Q508.3 -6.8 507 -5Q505.7 -3.1 504 -1.9Q502.6 -0.9 501.1 -0.5Q499.7 0 497.6 0Q493.3 0 489.8 -1.4Q486.3 -2.8 482.7 -4.3Q479.6 -5.7 477.6 -6.7Q475.7 -7.7 475.1 -8.2Q474.5 -8.8 474.5 -9.5Q474.5 -10.3 475.1 -10.8Q475.6 -11.2 476.3 -11.4Q479.5 -12.2 483.4 -12.8Q487.2 -13.4 490.9 -13.6Q494.4 -13.8 498.3 -14.3Q502.2 -14.8 505.5 -15.3Q507.9 -15.8 509.6 -17.3Q510.5 -18.2 511.7 -18.2ZM536.7 9.1Q537.4 9.8 536.9 10.7Q535.9 12 534.9 13.2Q533.9 14.4 532.9 15.6Q531.9 16.8 531.4 17.4Q530.9 18 530.5 18.6Q530 19.3 529 20.5Q528.7 20.9 528.2 20.9Q527.7 21 527.3 20.6L520.6 14.3Q519.9 13.6 520.5 12.8Q522.5 10.3 524.5 7.9Q526.4 5.5 528.3 3Q528.6 2.6 529.1 2.5Q529.7 2.4 530.1 2.8ZM540.3 -27.9Q541.2 -27.9 541.5 -27.5Q541.7 -27 541.7 -26.1Q541.7 -25.8 541.7 -25.6Q541.6 -25.4 541.6 -25.2Q541.6 -24.8 541.5 -24.7Q540 -20.3 537.9 -16.1Q535.8 -11.9 533.8 -7.9Q533 -6.5 531.3 -6.5Q530.2 -6.7 529.9 -7.6Q527.1 -6.7 523.7 -5.7Q520.3 -4.7 516.7 -4.7Q512.6 -4.7 510.4 -7.1Q508.1 -9.4 508.1 -13.1Q508.1 -15.6 508.8 -17.7Q509.4 -19.8 510.1 -21.6Q510.7 -23 511.4 -24.2Q512.1 -25.4 513 -26.4Q513.8 -27 514.2 -27Q515.5 -27 515.5 -25.5V-25.2Q515.5 -24.2 515.7 -23.3Q515.9 -22.4 516.2 -21.6Q516.7 -20.2 518 -19.9Q519.2 -19.5 521 -19.5Q523.9 -19.5 527 -20.1Q530.1 -20.8 532.3 -21.5Q534.9 -22.3 536.5 -23.4Q538 -24.5 538.9 -26.8Q539.1 -27.2 539.5 -27.6Q539.9 -27.9 540.3 -27.9ZM579.6 -33.6Q581 -33.6 581 -32Q581 -31.4 580.6 -30.5Q579.9 -28.4 578.8 -26.1Q577.7 -23.7 576.8 -21.7L576.1 -20.2L575.5 -19.6Q570.6 -16.9 565.2 -14.9Q559.8 -12.8 553.7 -11.4Q548.3 -10.1 543 -8.9Q537.7 -7.7 532.3 -6.6Q531.6 -6.5 531.2 -6.9Q530.8 -7.3 530.9 -8L533.2 -20.5Q533.4 -21.3 534.2 -21.5Q539.4 -22.3 543.7 -22.9Q548 -23.4 552.1 -24.4Q551.6 -25.7 551.2 -27.2Q550.9 -28.7 550.9 -30.5Q550.9 -30.9 551 -31.2Q551.1 -36.3 552.8 -40.8Q554.5 -45.3 556.9 -48.3Q559.8 -51.8 563.5 -51.8Q565.8 -51.7 567.9 -51.2Q570 -50.8 573.1 -50.1Q573.6 -50 573.9 -49.6Q574.2 -49.1 574 -48.5L569.9 -36Q569.5 -35 568.5 -35.3Q566.4 -35.9 564.3 -36.4Q562.2 -36.9 560.1 -37.1Q560.9 -34.5 562.3 -32.4Q563.7 -30.3 565.5 -28.7Q568.7 -28.9 571 -29.9Q573.2 -30.9 575.4 -31.9Q576.2 -32.3 577.1 -32.7Q577.9 -33 578.7 -33.3Q579 -33.6 579.1 -33.6Z"/></svg></span><span class="en" lang="en">Abdulaziz Dammas</span></p>
+            <p class="bname-en"><span class="ar" lang="en">Abdulaziz Dammas</span><span class="en" lang="ar"><span class="sr">عبدالعزيز الأحمري</span><svg class="rq" viewBox="-3.5 -126 587.5 172" style="width:5.875em" aria-hidden="true" focusable="false"><path d="M33.1 12.6Q32.9 13 32.3 13.3Q27.7 14.1 23.2 15Q18.6 15.9 14 16.7Q13.3 16.8 12.9 16.2Q12.4 15.7 12.8 15L18.4 3.6Q18.5 3.4 18.8 3.3Q19.1 3.1 19.3 3Q24 2.2 28.6 1.4Q33.1 0.5 37.6 -0.4Q38.3 -0.6 38.8 -0Q39.3 0.5 38.8 1.3ZM57.3 -57.2Q57.3 -56.9 57.2 -56.8Q57.2 -56.6 57.1 -56.3Q55.9 -53.8 54.9 -51Q53.8 -48.2 52.4 -45.9Q52.1 -45.4 51.6 -45.5Q51.1 -45.5 50.5 -45.5H49.9Q48.7 -45.5 47.5 -45.1Q46.6 -44.7 45.4 -43.9Q44.1 -43.1 44.1 -42.1Q44.1 -41.7 44.4 -41.4Q44.6 -41.1 44.7 -40.8Q45.6 -39.6 47.4 -38.9Q49.2 -38.2 51.1 -37.7Q52 -37.4 53 -37.2Q54.1 -37.1 55.1 -36.9Q57.7 -36.5 59.4 -34.7Q61.1 -32.9 61.1 -30.2Q61.1 -28.7 60.5 -27.1Q59.8 -25.4 58.6 -23.4Q55.8 -19.1 51.6 -15.4Q47.4 -11.7 42.9 -8.8Q41.3 -7.8 39.5 -6.8Q37.7 -5.8 35.9 -4.9Q32.7 -3.3 29 -2.1Q25.2 -0.8 21.2 -0.2Q20.3 -0.1 19.4 -0.1Q18.5 0 17.5 0Q12.9 0 9.1 -1.7Q5.2 -3.4 2.8 -6.3Q0.3 -9.2 -0.2 -12.8Q-0.5 -14.8 -0.5 -16.9Q-0.5 -21.6 0.7 -25.4Q1.8 -29.2 3.2 -32.7Q4.5 -35.9 6.2 -38.9Q8 -41.9 9.6 -44.6Q10.4 -45.9 11.1 -47Q11.8 -48 12.5 -48.9Q13.6 -50 14.5 -49.5Q15.3 -48.9 15.3 -47.9Q15.3 -47.6 15.2 -47.4Q15.2 -47.2 15.1 -47Q13.4 -43.4 11.4 -39.8Q9.5 -36.2 8.1 -32.1Q7.7 -30.8 7.4 -29.3Q7.1 -27.8 7.1 -26.1Q7.1 -22.2 9.2 -19.9Q11.2 -17.6 14.6 -16.6Q18 -15.6 22.2 -15.6Q24.2 -15.6 26.1 -15.8Q28 -16 29.6 -16.3Q39.1 -18 46.9 -22.4Q42.7 -23.3 39.5 -25.1Q36.2 -26.9 35.1 -30.6Q34.8 -31.7 34.8 -32.9Q34.8 -35.3 36.1 -38.5Q37.4 -41.7 39.3 -44.9Q41.2 -48.1 43 -50.6Q44.8 -53.1 45.8 -54.1Q46.6 -54.9 47.5 -55.6Q48.3 -56.3 49.3 -57Q51.4 -58.7 54.6 -59Q55.3 -59 56.3 -58.8Q57.3 -58.5 57.3 -57.2ZM100.4 -16Q100.1 -14.3 98.8 -13.6Q97.5 -12.4 96.5 -10.7Q95.4 -9 94.5 -7.3Q91.7 -1.9 87 -0.7Q86.1 -0.5 85.2 -0.4Q84.2 -0.3 83.2 -0.3Q80.9 -0.3 77.9 -0.9Q76.9 -1.1 74.7 -1.7Q72.5 -2.3 69.9 -3.2Q67.3 -4 65.1 -4.8Q62.9 -5.6 61.9 -6.3Q59.8 -8.3 62.6 -9.6Q66 -10.8 69.6 -11.8Q73.2 -12.7 77.1 -13.3Q84.6 -14.5 91.5 -16.3Q93.7 -16.9 95.2 -18.6Q96.3 -20.2 98.1 -19.8Q101 -19.3 100.4 -16ZM95.9 -11.4Q94.6 -11.4 93.9 -12.5Q93.1 -13.6 93.1 -14.9Q93.1 -16.1 93.6 -17Q94 -17.8 94.7 -18.6Q96.2 -21.8 98.5 -25Q100.8 -28.2 103.8 -29.7Q106.2 -30.9 108.9 -31.7Q111.6 -32.5 114.3 -33.4Q115.2 -35.5 116.2 -38.4Q117.2 -41.2 118.4 -44Q119.5 -46.7 120.7 -48.4Q122.1 -50.2 123.8 -50.4Q125.1 -50.8 128.2 -50.8H129.3Q132.2 -50.8 134.1 -49.7Q135.9 -48.5 135.3 -45.5Q133.5 -36.5 128.2 -29.9Q123 -23.2 115.1 -20.1Q112.9 -19.2 110.6 -18.5Q108.2 -17.8 105.8 -17.3H105.9Q101.6 -15.9 98.7 -13.3Q98.2 -12.7 97.5 -12.1Q96.8 -11.4 95.9 -11.4ZM165 -100.4Q169.2 -100.4 172.5 -99Q175.8 -97.5 175.8 -93.4Q175.8 -91.6 175.5 -89.8Q175.1 -88 174.5 -86.1Q171.7 -78.1 166 -72Q160.2 -65.8 152.5 -62.5L143.3 -58.6Q140.4 -57.3 137.2 -56.4Q133.9 -55.4 131.3 -53.7Q126.7 -51 125.4 -47.4Q125 -46.5 124.2 -46.7L122.2 -46.9Q121.7 -47 121.3 -47.5Q120.9 -47.9 121.2 -48.5L123.8 -55.8Q125.1 -59.8 128.1 -64.1Q131.3 -68.5 144.3 -72.8Q143.7 -74.5 143.4 -76.2Q143 -78 143 -80.1Q143 -85.7 145.2 -90.1Q147.5 -94.5 150.3 -96.5Q152.9 -98.2 156.8 -99.3Q160.7 -100.4 165 -100.4ZM151.5 -83.9Q153.1 -80.2 155.3 -77Q158.2 -78.3 161.2 -80Q164.2 -81.7 166.4 -83.6Q165.1 -85.8 161.4 -85.8Q159.8 -85.8 157.8 -85.5Q155.7 -85.1 154.5 -84.9Q152.4 -84.4 151.5 -83.9ZM211.7 -82.4Q211.2 -81.3 210.3 -80.7Q209.4 -80.1 208.3 -79.5Q208.1 -79.4 208 -79.3Q207.8 -79.2 207.6 -79Q208.1 -78.7 208.9 -78.5Q209.7 -78.3 210.2 -78.1Q211.5 -77.6 212.4 -76.6Q213.3 -75.6 213.3 -74.2Q213.3 -72.9 212.9 -72.1Q211.9 -69.6 209.3 -67.5Q206.6 -65.3 203.5 -64.8Q202.2 -64.7 201 -64.5Q199.8 -64.2 198.5 -64Q197.6 -63.9 197.3 -64.9Q196.9 -65.9 197.8 -66.3L199.9 -67.2Q201.3 -67.9 202.9 -68.6Q204.5 -69.2 205.8 -69.9Q205.3 -70.4 204.7 -70.6Q204 -70.8 203.4 -71.2Q201 -72.6 201 -74.9Q201 -76.4 202.1 -78.2Q203.2 -80.1 204.7 -81.8Q206.1 -83.4 206.9 -84.3Q208.4 -86 209.4 -86.8Q210.3 -87.5 212.2 -88.4Q213 -88.8 213.6 -88.2Q214.1 -87.6 213.8 -86.8ZM211.5 -15.1Q211.1 -14.4 210.2 -14.5Q209.3 -14.6 209.2 -15.5L205.8 -44.8L212.3 -56.8Q212.7 -57.6 213.6 -57.4Q214.4 -57.1 214.5 -56.3L215.9 -45.7Q216.6 -41.2 217.2 -36.2Q217.7 -31.1 218.1 -26.3ZM232.5 -30.6Q232 -34.8 231.4 -39.2Q230.7 -43.6 229.9 -47.6L232.3 -52.6Q233.2 -54.3 234 -56.1Q234.8 -57.8 235.6 -59.6Q236 -60.4 236.9 -60.3Q237.7 -60.2 237.9 -59.4Q238.8 -55.7 239.6 -52.1Q240.3 -48.4 240.8 -44.3Q240.5 -30.3 232.5 -19.6Q226.7 -12 218 -7Q209.3 -2.1 197 -1Q192.9 -0.7 188.8 -0.5Q184.7 -0.3 180.4 -0.2L177.1 0Q174.9 0 174.9 -1.5Q174.9 -2.1 175.3 -2.5Q175.7 -2.9 176.1 -3.2Q179.1 -4.6 182.6 -5.8Q186 -7 189.1 -8.3L209.9 -17.4L211.9 -18.4Q217.2 -20.7 222.3 -23.4Q227.4 -26.1 231.5 -29.7Q231.8 -29.9 232.1 -30.2Q232.3 -30.4 232.5 -30.6ZM249.6 -56.4 256.9 -68.1Q257.4 -68.8 258.2 -68.7Q259 -68.5 259.1 -67.6L261.9 -26.1L254.5 -14.5Q254.1 -13.8 253.3 -14Q252.5 -14.1 252.4 -15ZM340.4 -47.1Q341.1 -46.4 340.6 -45.5Q339.6 -44.2 338.6 -43Q337.6 -41.8 336.6 -40.6Q335.6 -39.4 335.1 -38.8Q334.6 -38.2 334.2 -37.6Q333.7 -36.9 332.7 -35.7Q332.4 -35.3 331.9 -35.2Q331.4 -35.2 331 -35.6L324.3 -41.9Q323.6 -42.6 324.2 -43.4Q326.2 -45.9 328.2 -48.3Q330.1 -50.7 332 -53.2Q332.3 -53.6 332.9 -53.7Q333.4 -53.8 333.8 -53.4ZM337.6 -16Q337.3 -14.3 336 -13.6Q334.7 -12.4 333.6 -10.7Q332.6 -9 331.7 -7.3Q328.9 -1.9 324.2 -0.7Q323.3 -0.5 322.4 -0.4Q321.4 -0.3 320.4 -0.3Q318.1 -0.3 315.1 -0.9Q314.1 -1.1 311.9 -1.7Q309.7 -2.3 307.1 -3.2Q304.5 -4 302.3 -4.8Q300.1 -5.6 299.1 -6.3Q297 -8.3 299.8 -9.6Q303.2 -10.8 306.8 -11.8Q310.4 -12.7 314.3 -13.3Q321.8 -14.5 328.7 -16.3Q330.9 -16.9 332.4 -18.6Q333.5 -20.2 335.3 -19.8Q338.2 -19.3 337.6 -16ZM357.7 5.1Q357.5 5.5 356.9 5.8Q352.3 6.6 347.8 7.5Q343.2 8.4 338.6 9.2Q337.9 9.3 337.4 8.8Q337 8.2 337.4 7.5L343 -3.9Q343.1 -4.1 343.4 -4.2Q343.7 -4.4 343.9 -4.5Q348.6 -5.3 353.1 -6.2Q357.7 -7 362.2 -7.9Q362.9 -8.1 363.4 -7.6Q363.9 -7 363.4 -6.2ZM332.1 -10.4Q330.9 -10.4 330.1 -11.6Q329.3 -12.7 329.3 -13.9Q329.3 -15.1 329.8 -16Q330.3 -16.8 330.9 -17.6Q331.6 -19.3 332.7 -21Q334.7 -26 338.4 -28.2H338.3Q341.1 -30 345.3 -30.8Q347.3 -31.1 349.2 -31.5Q351.1 -31.8 353 -32.2Q354.8 -32.5 356.6 -33.1Q358.4 -33.7 359.5 -34.7Q360.1 -35.3 360.9 -34.9Q361.6 -34.5 361.5 -33.7Q361 -27 358.1 -22.9Q355.1 -18.7 349.3 -17.2Q347.1 -16.7 345 -16.2Q342.9 -15.7 340.7 -15.3Q339.1 -15 337.5 -14.2Q335.9 -13.3 334.8 -12.3Q334.4 -11.6 333.8 -11Q333.1 -10.4 332.1 -10.4ZM404.3 -47.1Q405 -46.4 404.5 -45.5Q403.5 -44.2 402.5 -43Q401.5 -41.8 400.5 -40.6Q399.5 -39.4 399 -38.8Q398.5 -38.2 398.1 -37.6Q397.6 -36.9 396.6 -35.7Q396.3 -35.3 395.8 -35.2Q395.3 -35.2 394.9 -35.6L388.2 -41.9Q387.5 -42.6 388.1 -43.4Q390.1 -45.9 392.1 -48.3Q394 -50.7 395.9 -53.2Q396.2 -53.6 396.8 -53.7Q397.3 -53.8 397.7 -53.4ZM401.5 -16Q401.2 -14.3 399.9 -13.6Q398.6 -12.4 397.6 -10.7Q396.5 -9 395.6 -7.3Q392.8 -1.9 388.1 -0.7Q387.2 -0.5 386.2 -0.4Q385.3 -0.3 384.3 -0.3Q382 -0.3 379 -0.9Q378 -1.1 375.8 -1.7Q373.6 -2.3 371 -3.2Q368.4 -4 366.2 -4.8Q364 -5.6 363 -6.3Q360.9 -8.3 363.7 -9.6Q367.1 -10.8 370.7 -11.8Q374.3 -12.7 378.2 -13.3Q385.7 -14.5 392.6 -16.3Q394.8 -16.9 396.3 -18.6Q397.4 -20.2 399.2 -19.8Q402.1 -19.3 401.5 -16ZM396.2 -10.4Q394.9 -10.4 394.1 -11.5Q393.3 -12.6 393.3 -13.9Q393.3 -15.1 393.8 -16Q394.3 -16.8 394.9 -17.6Q395.4 -18.4 395.9 -19.4Q396.3 -20.3 396.7 -21Q397.8 -22.7 399 -24.2Q400.1 -25.7 401.3 -26.7Q403.8 -28.9 405.8 -29.2L414.9 -30.4Q415.2 -30.5 415.4 -30.6Q415.6 -30.6 416 -30.7L414.5 -35.7Q414.4 -35.9 414.4 -36.4Q414.4 -37.2 415.5 -39.1Q416.6 -40.8 418.5 -43.1Q420.3 -45.4 421.6 -46.8Q422.9 -48.3 423.5 -48.7Q426 -49.4 429.6 -49.4H430.6Q432.9 -49.3 434.5 -48.9Q436.1 -48.5 437 -47.6Q438.7 -45.9 438.7 -43.7Q438.7 -41.7 437.9 -39.9Q437 -38.1 436.2 -36.8V-36.9L431.3 -29.3Q429.3 -26 425.6 -23Q421.9 -20 418.3 -18.9Q415.6 -17.9 413 -17.1Q410.4 -16.3 407.5 -15.5L404.6 -14.7Q402.9 -14.3 401.5 -13.7Q400 -13.1 398.9 -12.3Q398.4 -11.7 397.8 -11.1Q397.1 -10.4 396.2 -10.4ZM462.9 -50.9V-49.4Q462.9 -39.7 459.1 -33.2Q455.2 -26.7 448.7 -23.2Q444.7 -21.1 439.8 -19.6Q434.9 -18 429.3 -18Q426.8 -18 424.7 -18.4Q422.6 -18.7 421.2 -19.7Q418.9 -21.1 418.9 -24Q419.8 -27.4 420.8 -30.6Q421.7 -33.7 422.8 -36.6Q423.2 -37.4 423.9 -37.4Q424.6 -37.4 425 -36.5Q425.7 -34.3 428 -33.6Q430.3 -32.9 433.2 -32.9Q437 -32.9 440.8 -33.8Q444.5 -34.6 447.6 -35.5Q449.6 -36.2 450.7 -36.5Q451.8 -36.8 453.3 -37.4Q453.3 -41.7 453.1 -45.8Q452.9 -49.9 452.6 -54.3L452.2 -61.4Q452.1 -64.2 451.9 -67.1Q451.7 -69.9 451.5 -72.4L458.9 -84.1Q459.4 -84.9 460.2 -84.6Q461 -84.3 461 -83.5ZM471.4 -56.4 478.7 -68.1Q479.2 -68.8 480 -68.7Q480.8 -68.5 480.9 -67.6L483.7 -26.1L476.3 -14.5Q475.9 -13.8 475.1 -14Q474.3 -14.1 474.2 -15ZM511.7 -18.2Q513.1 -18.2 513.8 -17.4Q514.5 -16.5 514.5 -15.4Q514.5 -12.7 512.6 -11.9Q511 -10.7 509.6 -8.8Q508.3 -6.8 507 -5Q505.7 -3.1 504 -1.9Q502.6 -0.9 501.1 -0.5Q499.7 0 497.6 0Q493.3 0 489.8 -1.4Q486.3 -2.8 482.7 -4.3Q479.6 -5.7 477.6 -6.7Q475.7 -7.7 475.1 -8.2Q474.5 -8.8 474.5 -9.5Q474.5 -10.3 475.1 -10.8Q475.6 -11.2 476.3 -11.4Q479.5 -12.2 483.4 -12.8Q487.2 -13.4 490.9 -13.6Q494.4 -13.8 498.3 -14.3Q502.2 -14.8 505.5 -15.3Q507.9 -15.8 509.6 -17.3Q510.5 -18.2 511.7 -18.2ZM536.7 9.1Q537.4 9.8 536.9 10.7Q535.9 12 534.9 13.2Q533.9 14.4 532.9 15.6Q531.9 16.8 531.4 17.4Q530.9 18 530.5 18.6Q530 19.3 529 20.5Q528.7 20.9 528.2 20.9Q527.7 21 527.3 20.6L520.6 14.3Q519.9 13.6 520.5 12.8Q522.5 10.3 524.5 7.9Q526.4 5.5 528.3 3Q528.6 2.6 529.1 2.5Q529.7 2.4 530.1 2.8ZM540.3 -27.9Q541.2 -27.9 541.5 -27.5Q541.7 -27 541.7 -26.1Q541.7 -25.8 541.7 -25.6Q541.6 -25.4 541.6 -25.2Q541.6 -24.8 541.5 -24.7Q540 -20.3 537.9 -16.1Q535.8 -11.9 533.8 -7.9Q533 -6.5 531.3 -6.5Q530.2 -6.7 529.9 -7.6Q527.1 -6.7 523.7 -5.7Q520.3 -4.7 516.7 -4.7Q512.6 -4.7 510.4 -7.1Q508.1 -9.4 508.1 -13.1Q508.1 -15.6 508.8 -17.7Q509.4 -19.8 510.1 -21.6Q510.7 -23 511.4 -24.2Q512.1 -25.4 513 -26.4Q513.8 -27 514.2 -27Q515.5 -27 515.5 -25.5V-25.2Q515.5 -24.2 515.7 -23.3Q515.9 -22.4 516.2 -21.6Q516.7 -20.2 518 -19.9Q519.2 -19.5 521 -19.5Q523.9 -19.5 527 -20.1Q530.1 -20.8 532.3 -21.5Q534.9 -22.3 536.5 -23.4Q538 -24.5 538.9 -26.8Q539.1 -27.2 539.5 -27.6Q539.9 -27.9 540.3 -27.9ZM579.6 -33.6Q581 -33.6 581 -32Q581 -31.4 580.6 -30.5Q579.9 -28.4 578.8 -26.1Q577.7 -23.7 576.8 -21.7L576.1 -20.2L575.5 -19.6Q570.6 -16.9 565.2 -14.9Q559.8 -12.8 553.7 -11.4Q548.3 -10.1 543 -8.9Q537.7 -7.7 532.3 -6.6Q531.6 -6.5 531.2 -6.9Q530.8 -7.3 530.9 -8L533.2 -20.5Q533.4 -21.3 534.2 -21.5Q539.4 -22.3 543.7 -22.9Q548 -23.4 552.1 -24.4Q551.6 -25.7 551.2 -27.2Q550.9 -28.7 550.9 -30.5Q550.9 -30.9 551 -31.2Q551.1 -36.3 552.8 -40.8Q554.5 -45.3 556.9 -48.3Q559.8 -51.8 563.5 -51.8Q565.8 -51.7 567.9 -51.2Q570 -50.8 573.1 -50.1Q573.6 -50 573.9 -49.6Q574.2 -49.1 574 -48.5L569.9 -36Q569.5 -35 568.5 -35.3Q566.4 -35.9 564.3 -36.4Q562.2 -36.9 560.1 -37.1Q560.9 -34.5 562.3 -32.4Q563.7 -30.3 565.5 -28.7Q568.7 -28.9 571 -29.9Q573.2 -30.9 575.4 -31.9Q576.2 -32.3 577.1 -32.7Q577.9 -33 578.7 -33.3Q579 -33.6 579.1 -33.6Z"/></svg></span></p>
+          </div>
+        </div>
+        <p class="brole ar">رائد أعمال ومصمم إبداعي متعدد المهارات<br>تصميم بصري · مواقع وتطبيقات · محتوى رقمي</p>
+        <p class="brole en" lang="en">Entrepreneur and multidisciplinary creative designer<br>Visual design · Websites and apps · Digital content</p>
+        <div class="bmeta"><span class="dot" aria-hidden="true"></span><span class="ar">الرياض، السعودية</span><span class="en" lang="en">Riyadh, Saudi Arabia</span></div>
+        <div class="bactions">
+          <a class="btn primary" href="abdulaziz-dammas.vcf" download><span class="ar">احفظ جهة الاتصال</span><span class="en" lang="en">Save contact</span></a>
+          <a class="btn" href="#cv"><span class="ar">السيرة الذاتية</span><span class="en" lang="en">Read CV</span></a>
+        </div>
+      </div>
+      <div class="bcard-contact" id="contact">
+        <p class="ctitle"><span class="ar">تواصل معي</span><span class="en" lang="en">Get in touch</span><span class="handle" dir="ltr">@A00ulaziz</span></p>
+        <ul class="icons">
+            <li><span class="ic" data-pending="linkedin" title="LinkedIn @A00ulaziz" role="img" aria-label="لينكدإن · LinkedIn @A00ulaziz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span></li>
+            <li><a class="ic" href="https://github.com/A00ulaziz" target="_blank" rel="noopener" title="GitHub @A00ulaziz" aria-label="قيت هب · GitHub @A00ulaziz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+            <li><a class="ic" href="https://x.com/A00ulaziz" target="_blank" rel="noopener" title="X @A00ulaziz" aria-label="إكس · X @A00ulaziz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+            <li><a class="ic" href="https://www.tiktok.com/@a00ulaziz" target="_blank" rel="noopener" title="TikTok @a00ulaziz" aria-label="تيك توك · TikTok @a00ulaziz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+            <li><a class="ic" href="https://www.instagram.com/a00ulaziz" target="_blank" rel="noopener" title="Instagram @a00ulaziz" aria-label="إنستقرام · Instagram @a00ulaziz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg></a></li>
+            <li><a class="ic" href="https://wa.me/966557014477" target="_blank" rel="noopener" title="WhatsApp" aria-label="واتساب · WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></li>
+        </ul>
+        <ul class="direct">
+          <li><a href="mailto:abdulazizalahmarid@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="ln"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5 12 13.5l8.5-6"/></svg><span>abdulazizalahmarid@gmail.com</span></a></li>
+          <li><a href="tel:+966557014477"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" class="ln"><path d="M6.6 3.5h2.2l1.3 4-1.9 1.4a11 11 0 0 0 6.9 6.9l1.4-1.9 4 1.3v2.2a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span>+966 55 701 4477</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV -->
+  <section id="cv" class="wrap cv" aria-labelledby="h-cv">
+    <div class="strip">
+      <h2 id="h-cv"><span class="ar"><span class="sr">السيرة الذاتية</span><svg class="rq" viewBox="-3.9 -126 385.1 172" style="width:3.851em" aria-hidden="true" focusable="false"><path d="M26.1 -59.9Q25.9 -59.5 25.3 -59.2Q20.7 -58.4 16.2 -57.5Q11.6 -56.6 7 -55.8Q6.3 -55.7 5.9 -56.2Q5.4 -56.8 5.8 -57.5L11.4 -68.9Q11.5 -69.1 11.8 -69.2Q12.1 -69.4 12.3 -69.5Q17 -70.3 21.6 -71.2Q26.1 -72 30.6 -72.9Q31.3 -73.1 31.8 -72.6Q32.3 -72 31.8 -71.2ZM7.8 -13Q6 -13 4 -13.9Q1.9 -14.8 0.5 -16.5Q-0.9 -18.1 -0.9 -20.4Q-0.9 -22 -0.5 -23.2Q1.1 -29.2 4 -34.3Q7 -39.4 10.3 -43.7Q10.8 -44.4 11.2 -44.9Q11.7 -45.3 12 -45.6V-45.5Q15.8 -49.2 19.3 -49.2Q20.6 -49.2 21.5 -48.8Q25.7 -47.1 25.9 -40L27.7 -14.2L20.3 -0.6Q19.9 0.1 19.1 -0.1Q18.2 -0.3 18.1 -1.1L17 -16.8Q15.4 -15.4 13.1 -14.2Q10.7 -13 7.8 -13ZM15.6 -29Q15.6 -30.8 15.2 -32.6Q14.9 -34.5 13.7 -34.9Q13.3 -35 13.1 -35.1Q12.9 -35.2 12.5 -35.2Q11.6 -35.2 10.6 -34.4Q9.8 -33.7 9.1 -33.1Q8.4 -32.5 7.9 -31.8Q7.6 -31.4 7.6 -31.2Q7.6 -30.9 7.9 -30.4Q8.9 -28.8 11 -28.1Q12.1 -27.8 13.5 -27.8Q14 -27.8 14.5 -27.9Q15 -27.9 15.5 -28Q15.5 -28.2 15.6 -28.3Q15.6 -28.4 15.6 -28.5ZM41.4 20Q41.2 20.4 40.6 20.7Q36 21.5 31.5 22.4Q26.9 23.3 22.3 24.1Q21.6 24.2 21.2 23.7Q20.7 23.1 21.1 22.4L26.7 11Q26.8 10.8 27.1 10.7Q27.4 10.5 27.6 10.4Q32.3 9.6 36.9 8.8Q41.4 7.9 45.9 7Q46.6 6.8 47.1 7.4Q47.6 7.9 47.1 8.7ZM39.4 -2.3Q38.2 -2.3 37.9 -3.5Q34.1 -2.2 29.2 -1.4Q24.3 -0.5 19.6 0Q19 0.1 18.6 -0.4Q18.3 -0.8 18.4 -1.4L20.4 -13.6Q20.6 -14.4 21.5 -14.6Q30.4 -15.4 35.8 -16.4Q38.5 -16.9 40.5 -17.5Q42.4 -18.1 43.4 -18.6Q45.7 -20 47 -22.8Q47.5 -23.7 48.5 -23.7Q49.8 -23.7 49.8 -22Q49.8 -20.4 49.3 -19.2Q48.8 -18.1 48.3 -16.7Q46.8 -12.7 44.9 -9.2Q43 -5.6 40.3 -2.7Q39.9 -2.3 39.5 -2.3ZM67.4 -41.5Q67.2 -41.1 66.6 -40.8Q62 -40 57.5 -39.1Q52.9 -38.2 48.3 -37.4Q47.6 -37.3 47.2 -37.9Q46.7 -38.4 47.1 -39.1L52.7 -50.5Q52.8 -50.7 53.1 -50.9Q53.4 -51 53.6 -51.1Q58.3 -51.9 62.9 -52.8Q67.4 -53.6 71.9 -54.5Q72.6 -54.7 73.1 -54.2Q73.6 -53.6 73.1 -52.8ZM67 -27.6Q67.4 -28.6 68.5 -28.2Q69.6 -27.9 69.6 -27.1Q69.5 -24 68.8 -21.4Q68 -18.7 66.9 -16.1Q64.2 -9.3 59.3 -6.5H59.4Q53.7 -3.3 39.4 -2.2Q38.9 -2.1 38.5 -2.5Q38.1 -3 38.2 -3.5L39.6 -16.5Q39.8 -17.3 40.8 -17.5Q44.5 -17.7 47.5 -17.9Q50.5 -18.2 53 -18.5Q55.5 -18.8 57.3 -19.1Q59.1 -19.5 60.3 -19.9Q62.7 -20.9 64.3 -22.9Q66 -25 67 -27.6ZM76.7 -56.4 84 -68.1Q84.5 -68.8 85.3 -68.7Q86.1 -68.5 86.2 -67.6L89 -26.1L81.6 -14.5Q81.2 -13.8 80.4 -14Q79.6 -14.1 79.5 -15ZM123.6 -44.9Q124.3 -44.2 123.8 -43.3Q122.8 -42 121.8 -40.8Q120.8 -39.6 119.8 -38.4Q118.8 -37.2 118.3 -36.6Q117.8 -36 117.4 -35.4Q116.9 -34.7 115.9 -33.5Q115.6 -33.1 115.1 -33Q114.6 -33 114.2 -33.4L107.5 -39.7Q106.8 -40.4 107.4 -41.2Q109.4 -43.7 111.4 -46.1Q113.3 -48.5 115.2 -51Q115.5 -51.4 116.1 -51.5Q116.6 -51.6 117 -51.2ZM117 -18.2Q118.4 -18.2 119.1 -17.4Q119.8 -16.5 119.8 -15.4Q119.8 -12.7 117.9 -11.9Q116.3 -10.7 115 -8.8Q113.6 -6.8 112.3 -5Q111 -3.1 109.3 -1.9Q107.9 -0.9 106.5 -0.5Q105 0 102.9 0Q98.6 0 95.1 -1.4Q91.6 -2.8 88 -4.3Q84.9 -5.7 83 -6.7Q81 -7.7 80.4 -8.2Q79.8 -8.8 79.8 -9.5Q79.8 -10.3 80.4 -10.8Q80.9 -11.2 81.6 -11.4Q84.8 -12.2 88.7 -12.8Q92.5 -13.4 96.2 -13.6Q99.7 -13.8 103.6 -14.3Q107.5 -14.8 110.8 -15.3Q113.2 -15.8 114.9 -17.3Q115.8 -18.2 117 -18.2ZM138.4 -22.9Q138.3 -31.7 137.8 -41.1Q137.3 -50.5 136.8 -58.8L144.2 -70.5Q144.6 -71.2 145.5 -71Q146.3 -70.7 146.3 -69.9L148 -36.3V-34.7Q148 -29.9 146.8 -25.5Q143.9 -14 133.8 -8.6Q130.6 -6.9 126.5 -5.5Q124.4 -4.8 122 -4.8Q118 -4.8 115.7 -7.1Q113.4 -9.4 113.4 -12.8Q113.4 -13.3 113.5 -13.8Q113.5 -14.3 113.6 -14.8Q114.1 -17.7 115 -20.4Q115.9 -23.1 117.5 -25.4Q118.2 -26.4 119.1 -26.4Q120.5 -26.4 120.6 -24.8V-24.4Q120.6 -21.6 122.1 -20.6Q123.5 -19.6 126.2 -19.6Q127.3 -19.6 128.6 -19.8Q129.8 -20 131.2 -20.4Q135.1 -21.5 138.4 -22.9ZM155.8 -56.4 163.1 -68.1Q163.6 -68.8 164.4 -68.7Q165.2 -68.5 165.3 -67.6L168.1 -26.1L160.7 -14.5Q160.3 -13.8 159.5 -14Q158.7 -14.1 158.6 -15ZM226.6 -52.9Q226.4 -52.5 225.8 -52.2Q221.2 -51.4 216.7 -50.5Q212.1 -49.6 207.5 -48.8Q206.8 -48.7 206.4 -49.2Q205.9 -49.8 206.3 -50.5L211.9 -61.9Q212 -62.1 212.3 -62.3Q212.6 -62.4 212.8 -62.5Q217.5 -63.3 222.1 -64.2Q226.6 -65 231.1 -65.9Q231.8 -66.1 232.3 -65.6Q232.8 -65 232.3 -64.2ZM228.3 -27.1Q228.3 -21.2 227 -16.1Q225.6 -11 223.4 -7.1Q220.6 -2.1 214.1 -0.5Q213 -0.2 212 -0.1Q211 0 210.2 0Q204 0 204 -6.6Q204 -7 204.1 -7.2Q204.2 -11.7 205.2 -16.6Q206.3 -21.5 208 -26.1Q209.7 -30.6 211.7 -34.1Q213.6 -37.6 215.4 -39.3Q218.2 -42.1 221 -42.1Q221.7 -42.1 222.4 -42Q223.1 -41.8 223.7 -41.3Q226.8 -39.1 228 -32.2Q228.3 -29.8 228.3 -27.1ZM220 -21.8Q219.4 -23.2 218.7 -24.9Q217.9 -26.5 216.4 -26.5Q215.3 -26.5 214.6 -25.4Q213.8 -24.3 213.3 -23.3Q212.7 -22.1 212.2 -21.1Q211.8 -20 211.4 -19.2Q210.7 -17.5 211.6 -16.9Q212.5 -16.2 214 -16.2Q216 -16.2 217.9 -17Q219.8 -17.8 220.9 -18.5Q220.9 -18.5 220.9 -18.6Q221 -18.6 221 -18.7Q221 -19.4 220.6 -20.2Q220.2 -21.1 220 -21.8ZM268.5 -16Q268.2 -14.3 266.9 -13.6Q265.6 -12.4 264.6 -10.7Q263.5 -9 262.6 -7.3Q259.8 -1.9 255.1 -0.7Q254.2 -0.5 253.2 -0.4Q252.3 -0.3 251.3 -0.3Q249 -0.3 246 -0.9Q245 -1.1 242.8 -1.7Q240.6 -2.3 238 -3.2Q235.4 -4 233.2 -4.8Q231 -5.6 230 -6.3Q227.9 -8.3 230.7 -9.6Q234.1 -10.8 237.7 -11.8Q241.3 -12.7 245.2 -13.3Q252.7 -14.5 259.6 -16.3Q261.8 -16.9 263.3 -18.6Q264.4 -20.2 266.2 -19.8Q269.1 -19.3 268.5 -16ZM288.2 8.2Q288 8.6 287.4 8.9Q282.8 9.7 278.2 10.6Q273.7 11.5 269.1 12.3Q268.4 12.4 267.9 11.9Q267.5 11.3 267.9 10.6L273.5 -0.8Q273.6 -1 273.9 -1.1Q274.2 -1.3 274.4 -1.4Q279.1 -2.2 283.6 -3Q288.2 -3.9 292.7 -4.8Q293.4 -5 293.9 -4.5Q294.4 -3.9 293.9 -3.1ZM265.7 -12.2Q264.8 -11.1 263.8 -10.6Q262.8 -10 261.5 -11Q260.8 -11.6 260.4 -12.4Q260.1 -13.3 260.4 -14.7Q260.3 -15.4 260.7 -15.9Q261.1 -16.5 261.3 -17.1Q262.1 -18.9 262.8 -20.8Q263.4 -22.7 264.3 -24.4Q265.9 -27.8 274 -30.3Q277.9 -31.5 280.8 -32Q283.6 -32.6 285.4 -32.4Q287.8 -32.1 287.7 -29.9Q287.5 -28.4 288.6 -28Q289.7 -27.6 291.2 -27.8Q292.5 -28 292.5 -26.6L292.3 -14.7Q292.3 -13.7 291.3 -13.5L283.4 -12.2Q280.7 -11.8 279.4 -13.1Q278.2 -14.4 278.7 -17.1Q278.7 -17 278.4 -17Q277.8 -17 277.2 -16.9Q276.6 -16.8 276 -16.7Q274.1 -16.2 272.2 -15.8Q270.4 -15.3 268.7 -14.6Q267.3 -13.7 265.7 -12.2ZM318.6 -18.9Q317.6 -18.9 317.3 -19.2Q315.7 -18.5 314.4 -17.9Q313.1 -17.3 311.2 -16.8Q310.2 -16.5 309.5 -16.5Q307.4 -16.5 306.7 -17.8Q304 -16.8 300.6 -16Q297.2 -15.2 294.1 -14.5Q292.8 -14.1 291.2 -13.7Q289.7 -13.2 288.3 -12.7Q287.6 -12.5 287.1 -13.1Q286.6 -13.6 286.9 -14.3L291.9 -27.7Q292.1 -28.4 293.1 -28.6Q295.8 -29 298.5 -29.5Q301.1 -30 304 -30.5Q310.5 -31.9 311.8 -36.2Q312 -36.5 312.3 -36.9Q312.6 -37.2 313 -37.2Q313.6 -37.2 314 -36.7Q314.3 -36.2 314.4 -35.7L314.6 -34.7V-34.1Q314.6 -33.6 314.6 -33.1Q314.5 -32.6 314.4 -32.1Q316.3 -32.3 318 -33.2Q319.6 -34.1 320.8 -35.1Q321.5 -35.6 321.9 -36.8Q322.2 -37.9 322.7 -38.9Q323.2 -39.9 324.2 -39.9Q325 -39.9 325.2 -39.6Q325.5 -39.2 325.6 -38.6V-37.6Q325.6 -36.9 325.6 -36.2Q325.5 -35.5 325.4 -34.8Q328 -35.6 329.5 -37.2Q330.9 -38.8 331.6 -41.4H331.5Q331.6 -42.2 332.2 -42.6Q332.9 -43.2 333.2 -43.1Q333.5 -43 334 -42.5Q334.4 -42.1 334.4 -41.5Q333.9 -36.3 332.8 -31.8Q331.6 -27.2 329.2 -24Q328.5 -23.1 327.2 -22.2Q326 -21.4 324.2 -20.5Q322.4 -19.8 321.1 -19.4Q319.7 -18.9 318.6 -18.9ZM348.9 -39.2Q348.8 -48.2 348.2 -56.5Q347.6 -64.7 347.1 -73.8L354.5 -85.5Q355 -86.3 355.8 -86Q356.5 -85.7 356.6 -84.9L358.4 -52.7V-51Q358.4 -45.8 357.3 -41.9Q355.8 -36.1 352.4 -31.9Q349 -27.6 344.2 -25Q344.1 -25 342.3 -24.5Q340.5 -23.9 337.8 -23.1Q335 -22.3 332 -21.6Q328.9 -20.9 326.2 -20.6L325.5 -21.5L327.6 -33.5Q327.8 -34.3 328.6 -34.5Q334.5 -35.5 339.4 -36.4Q344.3 -37.3 348.9 -39.2ZM365.9 -56.4 373.2 -68.1Q373.7 -68.8 374.5 -68.7Q375.3 -68.5 375.4 -67.6L378.2 -26.1L370.8 -14.5Q370.4 -13.8 369.6 -14Q368.8 -14.1 368.7 -15Z"/></svg></span><span class="en" lang="en">Curriculum vitae</span></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="tag" aria-hidden="true">CV</span>
+    </div>
+    <div class="cv-head">
+      <div>
+        <p class="cv-title"><span class="ar">عبدالعزيز الأحمري</span><span class="en" lang="en">Abdulaziz Dammas</span></p>
+        <p class="cv-sub ar">رائد أعمال ومصمم إبداعي متعدد المهارات</p>
+        <p class="cv-sub en" lang="en">Entrepreneur and multidisciplinary creative designer</p>
+        <p class="print-contact">Riyadh · +966 55 701 4477 · abdulazizalahmarid@gmail.com · github.com/A00ulaziz</p>
+      </div>
+      <button class="btn" id="printBtn" type="button"><span class="ar">اطبعها أو احفظها PDF</span><span class="en" lang="en">Print or save as PDF</span></button>
+    </div>
+
+    <div class="cv-grid">
+      <div>
+        <div class="block">
+          <h3><span class="ar">الملخص</span><span class="en" lang="en">Summary</span></h3>
+          <p class="ar">ما أحصر نفسي في مجال واحد: أبني الفكرة من أولها لآخرها، من الهوية البصرية والمطبوعات والعروض إلى الموقع والتطبيق. التصميم الإبداعي هو الخيط اللي يجمع شغلي كله، سواء في منتجع روك الرملي أو تطبيق حركة أو منصة دماس. أتعلم بسرعة وأتقن ما أحبه، وأحافظ على تركيزي حتى يكتمل العمل، وأعرف بدقة ما أنجزته وما بقي. ذائقتي واضحة، وأعرف ما يلفت انتباه الناس ويترك أثراً عندهم. أعمل مع العائلة منذ الصغر، وتعلمت مهاراتي الرقمية ذاتياً.</p>
+          <p class="en" lang="en">I don't confine myself to one field. I take an idea from start to finish, from visual identity, print and presentations to the website and the app. Creative design is the thread that ties my work together, whether at Rock Sandy resort, the Harakah app or the Dammas platform. I learn fast and master what I love, I keep my focus until the work is complete, and I know exactly what is done and what is left. My taste is clear, and I know what catches people's attention and stays with them. I have worked with my family since I was young, and my digital skills are self-taught.</p>
+        </div>
+
+        <div class="block">
+          <h3><span class="ar">الخبرة العملية</span><span class="en" lang="en">Experience</span></h3>
+          <ol class="tl">
+            <li>
+              <p class="job"><span class="ar">منتجع ومخيم روك الرملي</span><span class="en" lang="en">Rock Sandy Resort and Camp</span></p>
+              <p class="job-meta ar"><b>منشئ الموقع والتطبيق</b> · المزاحمية · 2025 حتى الآن</p>
+              <p class="job-meta en" lang="en"><b>Website and app creator</b> · Al-Muzahimiyah · 2025 to present</p>
+              <ul class="pts ar">
+                <li>بناء موقع المنتجع ثنائي اللغة (عربي وإنجليزي) وربطه بنظام لاستقبال الاستفسارات والرد على العملاء.</li>
+                <li>تصميم غلاف مقترح فعاليات الشركات بعدة خيارات تُعرض على مالك المنتجع ليختار منها.</li>
+                <li>تصميم عقود الإيجار وصور تقويم الحجوزات، وتحديثها لكل عميل مع المحافظة على هوية التصميم.</li>
+                <li>تصميم بطاقات ترحيب لكل عميل (حجزكم مؤكد)، مع قالب جاهز يتكرر استخدامه.</li>
+              </ul>
+              <ul class="pts en" lang="en">
+                <li>Built the resort's bilingual website (Arabic and English) and connected it to a system that receives enquiries and replies to guests.</li>
+                <li>Designed the corporate events proposal cover in several options for the resort owner to choose from.</li>
+                <li>Designed rental contracts and booking calendar images, updated for each client while keeping the design identity.</li>
+                <li>Designed a welcome card for each client ("Your booking is confirmed"), with a reusable template.</li>
+              </ul>
+            </li>
+            <li>
+              <p class="job"><span class="ar">مستشار محتوى إبداعي ومنسق إنتاج</span><span class="en" lang="en">Creative content consultant and production coordinator</span></p>
+              <p class="job-meta ar"><b>عمل حر</b> · 2023 حتى الآن</p>
+              <p class="job-meta en" lang="en"><b>Freelance</b> · 2023 to present</p>
+              <ul class="pts ar">
+                <li>تطوير الأفكار والأسئلة الحوارية لصناع المحتوى، منهم صانع المحتوى عز الخد.</li>
+                <li>مرافقة جلسات التصوير وتوجيه الطرح وإيقاع المقطع.</li>
+                <li>مراجعة المواد بعد التصوير وتقديم ملاحظات تحريرية.</li>
+                <li>تنسيق المواهب عبر علاقاتي مع أندية السينما والموسيقى والأزياء في الجامعات.</li>
+              </ul>
+              <ul class="pts en" lang="en">
+                <li>Develop ideas and interview questions for content creators, among them the creator <span lang="ar">عز الخد</span>.</li>
+                <li>Join shoots and guide the delivery and pacing of each clip.</li>
+                <li>Review footage after the shoot and give editorial notes.</li>
+                <li>Coordinate talent through my ties with university cinema, music and fashion clubs.</li>
+              </ul>
+            </li>
+            <li>
+              <p class="job"><span class="ar">دماس للاستثمار العقاري (شركة العائلة)</span><span class="en" lang="en">Dammas Real Estate Investment (family business)</span></p>
+              <p class="job-meta ar"><b>أخصائي مبيعات وتطوير علاقات</b> · سبتمبر 2021 حتى الآن</p>
+              <p class="job-meta en" lang="en"><b>Sales and relationship development specialist</b> · September 2021 to present</p>
+              <ul class="pts ar"><li>إدارة علاقات العملاء والتفاوض على الصفقات وتنسيق العقود.</li></ul>
+              <ul class="pts en" lang="en"><li>Manage client relationships, negotiate deals and coordinate contracts.</li></ul>
+            </li>
+            <li>
+              <p class="job"><span class="ar">مؤسسة دماس لمعدات السلامة والمقاولات</span><span class="en" lang="en">Dammas Est. for Safety Equipment and Contracting</span></p>
+              <p class="job-meta ar"><b>مساعد إداري ومنسق عمليات</b> · نوفمبر 2018 إلى مايو 2021</p>
+              <p class="job-meta en" lang="en"><b>Administrative assistant and operations coordinator</b> · November 2018 to May 2021</p>
+              <ul class="pts ar"><li>التنسيق اللوجستي ومتابعة الموردين وجداول المشاريع، وإعداد التقارير الإدارية.</li></ul>
+              <ul class="pts en" lang="en"><li>Logistics coordination, supplier follow-up and project schedules, and preparing administrative reports.</li></ul>
+            </li>
+          </ol>
+        </div>
+
+        <div class="block">
+          <h3><span class="ar">مشاريع شخصية</span><span class="en" lang="en">Personal projects</span></h3>
+          <dl class="kv">
+            <div><dt><span class="ar">حَرَكَة</span><span class="en" lang="en">Harakah</span></dt>
+              <dd class="ar">تطبيق ويب لتعليم اللغة العربية، فيه محرك نحوي واستوديو للخط العربي. صممته وبنيته بواجهة عربية من اليمين لليسار.</dd>
+              <dd class="en" lang="en">A web app for learning Arabic, with a grammar engine and an Arabic calligraphy studio. I designed and built it with a right-to-left Arabic interface.</dd></div>
+            <div><dt><span class="ar">دمّاس</span><span class="en" lang="en">Dammas</span></dt>
+              <dd class="ar">منصة ذكية للاستثمار والتطوير العقاري في السعودية، في مرحلة التخطيط والتصميم.</dd>
+              <dd class="en" lang="en">A smart platform for real estate investment and development in Saudi Arabia, at the planning and design stage.</dd></div>
+            <div><dt><span class="ar">محتوى تيك توك</span><span class="en" lang="en">TikTok content</span></dt>
+              <dd class="ar">صور سينمائية بالذكاء الاصطناعي، وسلسلة مقاطع عن شخصيات سعودية بالعربي والإنجليزي.</dd>
+              <dd class="en" lang="en">AI cinematic imagery, and a series of clips about Saudi figures in Arabic and English.</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <aside class="side" aria-label="المهارات والتعليم واللغات">
+        <div class="box">
+          <h3><span class="ar">المهارات</span><span class="en" lang="en">Skills</span></h3>
+          <dl class="kv">
+            <div><dt><span class="ar">تصميم بصري</span><span class="en" lang="en">Visual design</span></dt>
+              <dd class="ar">هويات ومطبوعات، عروض تقديمية، بطاقات وعقود، محتوى سوشال ميديا</dd>
+              <dd class="en" lang="en">Identities and print, presentations, cards and contracts, social media content</dd></div>
+            <div><dt><span class="ar">تجربة المستخدم</span><span class="en" lang="en">User experience</span></dt>
+              <dd class="ar">واجهات عربية من اليمين لليسار، تصميم مريح وواضح</dd>
+              <dd class="en" lang="en">Right-to-left Arabic interfaces, calm and clear design</dd></div>
+            <div><dt><span class="ar">بناء رقمي</span><span class="en" lang="en">Digital build</span></dt>
+              <dd class="ar">مواقع وتطبيقات ويب، أتمتة الردود والاستفسارات</dd>
+              <dd class="en" lang="en">Websites and web apps, automated replies and enquiries</dd></div>
+            <div><dt><span class="ar">شخصية</span><span class="en" lang="en">Personal</span></dt>
+              <dd class="ar">سرعة تعلم، تركيز، متابعة دقيقة لما أُنجز وما بقي، ذائقة بصرية</dd>
+              <dd class="en" lang="en">Fast learning, focus, close tracking of what is done and what is left, visual taste</dd></div>
+          </dl>
+        </div>
+        <div class="box">
+          <h3><span class="ar">الأدوات</span><span class="en" lang="en">Tools</span></h3>
+          <ul class="chips"><li>Canva</li><li>Microsoft Office</li><li>Google Workspace</li></ul>
+        </div>
+        <div class="box">
+          <h3><span class="ar">التعليم</span><span class="en" lang="en">Education</span></h3>
+          <dl class="kv"><div>
+            <dt><span class="ar">جامعة الملك سعود</span><span class="en" lang="en">King Saud University</span></dt>
+            <dd class="ar">كلية العلوم الإنسانية والاجتماعية<br>بكالوريوس اللغة العربية (انتظام) · طالب حالياً</dd>
+            <dd class="en" lang="en">College of Humanities and Social Sciences<br>BA in Arabic Language (full time) · current student</dd>
+          </div></dl>
+        </div>
+        <div class="box">
+          <h3><span class="ar">اللغات</span><span class="en" lang="en">Languages</span></h3>
+          <dl class="kv">
+            <div><dt><span class="ar">العربية</span><span class="en" lang="en">Arabic</span></dt><dd><span class="ar">اللغة الأم</span><span class="en" lang="en">Native</span></dd></div>
+            <div><dt><span class="ar">الإنجليزية</span><span class="en" lang="en">English</span></dt><dd><span class="ar">ممتاز: تحدثاً وكتابة وقراءة</span><span class="en" lang="en">Excellent: speaking, writing and reading</span></dd></div>
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="wrap" aria-labelledby="h-work">
+    <div class="strip">
+      <h2 id="h-work"><span class="ar"><span class="sr">أعمالي</span><svg class="rq" viewBox="-3.5 -126 168.8 172" style="width:1.688em" aria-hidden="true" focusable="false"><path d="M38.4 14.8Q38.2 15.2 37.6 15.5Q33 16.3 28.5 17.2Q23.9 18.1 19.3 18.9Q18.6 19 18.2 18.4Q17.7 17.9 18.1 17.2L23.7 5.8Q23.8 5.6 24.1 5.4Q24.4 5.3 24.6 5.2Q29.3 4.4 33.9 3.5Q38.4 2.7 42.9 1.8Q43.6 1.6 44.1 2.1Q44.6 2.7 44.1 3.5ZM7.1 -25.8Q7.1 -21.9 9.2 -19.6Q11.2 -17.3 14.6 -16.3Q18 -15.3 22.2 -15.3Q24.1 -15.3 25.9 -15.5Q27.7 -15.7 29.6 -16Q35.8 -17.1 41 -19.4Q46.2 -21.6 51 -24.2L50.8 -24.3Q48 -25.3 45 -26Q42.1 -26.7 38.9 -27.3L35.4 -28.1Q33.3 -28.7 34.5 -31.5Q35.6 -34.2 37 -37.1Q38.4 -40 39.8 -42.5Q40 -42.7 40.4 -43Q40.8 -43.2 41.2 -43.1L51.2 -40.7Q53.8 -40.1 56.3 -39.2Q58.8 -38.4 60.6 -37Q61.9 -35.9 62 -34.4Q62 -32.9 61.5 -31.4Q61 -29.8 60.4 -28.7L59.8 -27.6Q57.8 -23.8 55.9 -20.8Q53.9 -17.7 51.5 -15.1Q49.1 -12.4 45.4 -9.8Q40 -6.1 32.6 -3.1Q25.2 0 16.9 0Q9.4 0 4.6 -4Q-0.2 -8.1 -0.5 -14.5V-16.7Q-0.5 -21.5 0.7 -25.2Q1.8 -29 3.2 -32.5Q3.9 -34.2 4.7 -35.8Q5.5 -37.3 6.3 -38.8Q7.7 -41.4 9.2 -43.9Q10.8 -46.3 12.3 -48.4Q12.8 -48.9 13.9 -49.2Q14.9 -49.5 15.3 -48.4Q15.4 -47.8 15 -46.8H15.1Q13.9 -44.1 12.4 -41.4Q10.8 -38.7 9.6 -35.8Q9.2 -34.8 8.9 -33.9Q8.5 -32.9 8.1 -31.8Q7.1 -28.8 7.1 -25.8ZM58.5 -61.8V-60.3Q58.5 -55.7 57.3 -51Q56.6 -47.9 55.1 -45.1Q53.6 -42.2 51.6 -39.6Q51.5 -39.4 51.2 -39.2Q50.8 -39 50.4 -39.1L41 -41.5Q40.6 -41.7 40.2 -42.2Q39.9 -42.6 40.2 -43.2L40.9 -44.8Q41 -44.9 41.2 -45.2Q41.5 -45.4 41.6 -45.4Q43.3 -46 45.4 -46.8Q47.4 -47.5 48.9 -48.3Q48.8 -55.6 48.3 -63L47.3 -78.7L54.7 -90.4Q55.2 -91.1 56.1 -90.9Q56.9 -90.7 56.9 -89.8ZM65.4 -56.5 71.7 -68.1Q72.1 -68.9 73 -68.7Q73.8 -68.5 73.9 -67.7L77.6 -12.4L71.5 -0.6Q71.1 0.1 70.2 0Q69.3 -0.1 69.3 -1.1ZM91.9 -25.8Q92.8 -27.7 94.2 -29.7Q95.6 -31.7 97.7 -31.8Q99.4 -32.3 102.1 -32.3H103.2Q106.1 -32.3 108 -31.2Q109.8 -30 109.1 -27Q107.9 -21.2 106.7 -19Q105.6 -17 103.6 -14.6Q101.6 -12.1 99.3 -10.4Q95.3 -7.5 90.2 -5.5Q85.1 -3.6 79.5 -2.2L74.5 -1L70.7 0Q70 0.1 69.6 -0.3Q69.2 -0.7 69.3 -1.4L71.4 -13.8Q71.6 -14.6 72.4 -14.8Q76.8 -15.3 80.8 -16.1Q84.7 -17 88.5 -18.1ZM119.6 -60.8Q120.3 -58.2 121.8 -56.1Q123.2 -54 124.9 -52.4Q128.1 -52.6 130.5 -53.7Q132.8 -54.7 135 -55.7Q135.8 -56.1 136.7 -56.4Q137.6 -56.7 138.4 -57.1Q141.3 -58 140 -54.2Q139.3 -52.1 138.2 -49.8Q137.2 -47.4 136.2 -45.4L135.5 -44L135.1 -43.4Q133.2 -42.4 130.6 -41.5Q128 -40.6 125.7 -39.8Q122.4 -38.7 119 -37.6Q115.6 -36.4 112.3 -35.2L107.7 -33.6Q103.3 -31.8 100.2 -29.4Q97 -27 95.1 -22.4Q95 -22.2 94.7 -21.9Q94.3 -21.6 93.9 -21.7L91.9 -21.9Q91.3 -22 91 -22.5Q90.6 -22.9 90.9 -23.6L92.2 -26.4Q94.5 -31.6 97.3 -36.5Q100 -41.3 104.2 -44.4Q105.8 -45.5 107.6 -46.5Q109.4 -47.4 111.5 -48.1Q110.9 -49.5 110.7 -51.2Q110.4 -52.9 110.4 -54.8Q110.6 -60 112.2 -64.5Q113.8 -68.9 116.3 -71.9Q119.3 -75.5 122.9 -75.5Q125.7 -75.4 127.9 -74.8Q130.1 -74.2 132.5 -73.8Q133 -73.7 133.3 -73.3Q133.6 -72.9 133.4 -72.3L129.3 -59.7Q128.9 -58.7 127.9 -59Q126 -59.7 123.9 -60.1Q121.8 -60.5 119.6 -60.8ZM160.1 -90.1Q159.6 -89 158.7 -88.4Q157.8 -87.8 156.7 -87.2Q156.5 -87.1 156.3 -87Q156.2 -86.9 156 -86.7Q156.5 -86.4 157.3 -86.2Q158.1 -86 158.6 -85.8Q159.9 -85.3 160.8 -84.3Q161.7 -83.3 161.7 -81.9Q161.7 -80.6 161.3 -79.8Q160.3 -77.3 157.7 -75.2Q155 -73 151.9 -72.5Q150.6 -72.4 149.4 -72.2Q148.2 -71.9 146.9 -71.7Q146 -71.6 145.7 -72.6Q145.3 -73.6 146.2 -74L148.3 -74.9Q149.7 -75.6 151.3 -76.2Q152.9 -76.9 154.2 -77.6Q153.7 -78.1 153.1 -78.3Q152.4 -78.5 151.8 -78.9Q149.4 -80.3 149.4 -82.6Q149.4 -84.1 150.5 -86Q151.6 -87.8 153.1 -89.5Q154.5 -91.1 155.3 -92Q156.8 -93.7 157.8 -94.5Q158.7 -95.2 160.6 -96.1Q161.4 -96.5 161.9 -95.9Q162.5 -95.3 162.2 -94.5ZM149.4 -56.4 156.7 -68.1Q157.2 -68.8 158 -68.7Q158.8 -68.5 158.9 -67.6L161.7 -26.1L154.3 -14.5Q153.9 -13.8 153.1 -14Q152.3 -14.1 152.2 -15Z"/></svg></span><span class="en" lang="en">My work</span></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="tag" aria-hidden="true">6 projects</span>
+    </div>
+    <div class="works">
+      <article class="work">
+        <img data-a="card-harakah.svg" src="assets/green/card-harakah.svg" width="580" height="210" alt="">
+        <div class="work-body">
+          <h3><span class="ar">حَرَكَة</span><span class="en" lang="en">Harakah</span></h3>
+          <p class="ar">تطبيق ويب لتعليم العربية: محرك إعراب يحلل الجملة، واستوديو للخط العربي، وشاشات منهج وتمارين.</p>
+          <p class="en" lang="en">A web app for learning Arabic: a grammar engine that parses a sentence, an Arabic calligraphy studio, and curriculum and practice screens.</p>
+          <p class="role ar">دوري: الفكرة والتصميم والبناء.</p>
+          <p class="role en" lang="en">My part: concept, design and build.</p>
+          <span class="state"><span class="dot" aria-hidden="true"></span><span class="ar">قيد التطوير · الكود خاص</span><span class="en" lang="en">In progress · private code</span></span>
+        </div>
+      </article>
+      <article class="work">
+        <img data-a="card-dammas.svg" src="assets/green/card-dammas.svg" width="580" height="210" alt="">
+        <div class="work-body">
+          <h3><span class="ar">دمّاس</span><span class="en" lang="en">Dammas</span></h3>
+          <p class="ar">منصة ذكية للاستثمار والتطوير العقاري في السعودية.</p>
+          <p class="en" lang="en">A smart platform for real estate investment and development in Saudi Arabia.</p>
+          <p class="role ar">دوري: الفكرة والتخطيط والتصميم.</p>
+          <p class="role en" lang="en">My part: concept, planning and design.</p>
+          <span class="state"><span class="dot amber" aria-hidden="true"></span><span class="ar">تخطيط وتصميم · الكود خاص</span><span class="en" lang="en">Planning and design · private code</span></span>
+        </div>
+      </article>
+      <article class="work">
+        <img data-a="card-rocksandy.svg" src="assets/green/card-rocksandy.svg" width="580" height="210" alt="">
+        <div class="work-body">
+          <h3><span class="ar">روك الرملي</span><span class="en" lang="en">Rock Sandy</span></h3>
+          <p class="ar">موقع ثنائي اللغة لمنتجع ومخيم في المزاحمية، ومعه تصاميم المنتجع: العقود وبطاقات الترحيب ومقترح الفعاليات.</p>
+          <p class="en" lang="en">A bilingual website for a resort and camp in Al-Muzahimiyah, along with the resort's designs: contracts, welcome cards and the events proposal.</p>
+          <p class="role ar">دوري: منشئ الموقع والتطبيق.</p>
+          <p class="role en" lang="en">My part: website and app creator.</p>
+          <span class="state"><span class="dot" aria-hidden="true"></span><span class="ar">قيد التطوير · الكود خاص</span><span class="en" lang="en">In progress · private code</span></span>
+        </div>
+      </article>
+      <article class="work">
+        <img data-a="card-khawarizmi.svg" src="assets/green/card-khawarizmi.svg" width="580" height="210" alt="">
+        <div class="work-body">
+          <h3><span class="ar">الخوارزمي</span><span class="en" lang="en">al-khawarizmi</span></h3>
+          <p class="ar">أداة لتحليل النصوص والمشاعر العربية في منصات التواصل.</p>
+          <p class="en" lang="en">A tool for analysing Arabic text and sentiment on social platforms.</p>
+          <a class="more" href="https://github.com/a00ulaziz/al-khawarizmi" target="_blank" rel="noopener"><span class="ar">افتحه على GitHub</span><span class="en" lang="en">Open on GitHub</span></a>
+        </div>
+      </article>
+      <article class="work">
+        <img data-a="card-spark.svg" src="assets/green/card-spark.svg" width="580" height="210" alt="">
+        <div class="work-body">
+          <h3 lang="en" dir="ltr">spark-pipeline</h3>
+          <p class="ar">خط معالجة بيانات صغير يعمل على GitHub Actions.</p>
+          <p class="en" lang="en">A small data pipeline that runs on GitHub Actions.</p>
+          <a class="more" href="https://github.com/a00ulaziz/spark-pipeline" target="_blank" rel="noopener"><span class="ar">افتحه على GitHub</span><span class="en" lang="en">Open on GitHub</span></a>
+        </div>
+      </article>
+      <article class="work">
+        <img class="tv" data-a="avatar-wide.jpg" src="assets/green/avatar-wide.jpg" width="580" height="210" alt="">
+        <div class="work-body">
+          <h3><span class="ar">محتوى <span lang="en" dir="ltr">@a00ulaziz</span></span><span class="en" lang="en">@a00ulaziz content</span></h3>
+          <p class="ar">صور سينمائية بالذكاء الاصطناعي، وسلسلة مقاطع عن شخصيات سعودية بالعربي والإنجليزي.</p>
+          <p class="en" lang="en">AI cinematic imagery, and a series of clips about Saudi figures in Arabic and English.</p>
+          <a class="more" href="https://www.tiktok.com/@a00ulaziz" target="_blank" rel="noopener"><span class="ar">الحساب على تيك توك</span><span class="en" lang="en">The account on TikTok</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DESIGNS -->
+  <section id="designs" class="wrap" aria-labelledby="h-designs">
+    <div class="strip">
+      <h2 id="h-designs"><span class="ar"><span class="sr">تصاميمي</span><svg class="rq" viewBox="-3.5 -126 244.7 172" style="width:2.447em" aria-hidden="true" focusable="false"><path d="M30.5 13Q30.3 13.4 29.7 13.7Q25.1 14.5 20.6 15.4Q16 16.3 11.4 17.1Q10.7 17.2 10.2 16.7Q9.8 16.1 10.2 15.4L15.8 4Q15.9 3.8 16.2 3.7Q16.5 3.5 16.7 3.4Q21.4 2.6 26 1.8Q30.5 0.9 35 0Q35.7 -0.2 36.2 0.4Q36.7 0.9 36.2 1.7ZM7.1 -26.1Q7.1 -22.2 9.2 -19.9Q11.2 -17.6 14.6 -16.6Q18 -15.6 22.2 -15.6Q24.2 -15.6 26.1 -15.8Q28 -16 29.6 -16.3Q39.1 -18 46.9 -22.4Q42.7 -23.3 39.5 -25.1Q36.2 -26.9 35.1 -30.6Q34.8 -31.5 34.8 -32.7Q34.8 -35.3 35.7 -37.5Q36.6 -39.7 37.5 -41.6Q38 -42.6 38.5 -43.5Q39 -44.5 39.5 -45.5Q39.9 -46.2 40.7 -46.1Q41.5 -46 41.7 -45.2Q43 -41.2 46.9 -39.5Q50.7 -37.7 55.1 -36.9Q57.7 -36.5 59.4 -34.7Q61.1 -32.9 61.1 -30.2Q61.1 -28.7 60.5 -27.1Q59.8 -25.4 58.6 -23.4Q55.8 -19.1 51.6 -15.4Q47.4 -11.7 42.9 -8.8Q41.3 -7.8 39.5 -6.8Q37.7 -5.8 35.9 -4.9Q32.7 -3.3 29 -2.1Q25.2 -0.8 21.2 -0.2Q20.3 -0.1 19.4 -0.1Q18.5 0 17.5 0Q12.9 0 9.1 -1.7Q5.2 -3.4 2.8 -6.3Q0.3 -9.2 -0.2 -12.8Q-0.5 -14.8 -0.5 -16.9Q-0.5 -21.6 0.7 -25.4Q1.8 -29.2 3.2 -32.7Q4.5 -35.9 6.2 -38.9Q8 -41.9 9.6 -44.6Q10.4 -45.9 11.1 -47Q11.8 -48 12.5 -48.9Q13.1 -49.5 13.7 -49.5Q14.2 -49.5 14.8 -49.2Q15.3 -48.9 15.3 -47.9Q15.3 -47.6 15.2 -47.4Q15.2 -47.2 15.1 -47Q13.4 -43.4 11.4 -39.8Q9.5 -36.2 8.1 -32.1Q7.7 -30.8 7.4 -29.3Q7.1 -27.8 7.1 -26.1ZM51.1 -44.8Q48.1 -43.5 45.8 -42.1Q44.3 -41.1 43.1 -39.9Q41.8 -38.6 40.8 -37.1Q40 -35.9 39.1 -36.7L37.3 -38Q36.7 -38.6 37 -39.4L37.9 -41.6Q39.8 -46.1 42 -50Q44.1 -53.9 48 -56.3Q50 -57.5 52.2 -58.6Q54.3 -59.7 56.6 -60.5Q58.3 -64.5 60 -68.2Q61.3 -71.2 62.8 -72.8Q64.1 -74.2 65.8 -74.4Q67.5 -74.9 70.2 -74.9H71.3Q74.6 -74.9 76.2 -73.7Q77.8 -72.4 77.3 -69.6Q76.8 -67.3 76.3 -65.2Q75.8 -63.1 74.9 -61.5Q73.4 -58.9 71.6 -56.8Q69.8 -54.7 67.2 -52.8Q64.5 -50.9 61.2 -49.3Q57.9 -47.7 54.5 -46.3ZM104.9 -58.3Q104.7 -57.9 104.1 -57.6Q99.5 -56.8 95 -55.9Q90.4 -55 85.8 -54.2Q85.1 -54.1 84.7 -54.7Q84.2 -55.2 84.6 -55.9L90.2 -67.3Q90.3 -67.5 90.6 -67.7Q90.9 -67.8 91.1 -67.9Q95.8 -68.7 100.3 -69.6Q104.9 -70.4 109.4 -71.3Q110.1 -71.5 110.6 -71Q111.1 -70.4 110.6 -69.6ZM86.9 -98.4Q89.8 -98.4 91.8 -97.1Q93.7 -95.7 95.1 -94L98 -94.5Q98.7 -94.6 99.2 -94.1Q99.6 -93.6 99.3 -92.8L93.2 -79.8Q92.9 -79.3 92.4 -79.1L91.2 -78.8L90.6 -78.7Q86.9 -78.6 86 -81.5Q84.8 -84 83.1 -84Q82.7 -84 82.3 -83.9Q82 -83.8 81.6 -83.6V-83.7Q79.4 -83 77.5 -81.6Q75.5 -80.2 73.7 -78.3Q69.8 -74.4 67.1 -70.5Q66.7 -69.8 65.9 -70L63 -70.8Q62.1 -71.1 62.2 -71.9Q62.2 -72.7 62.8 -73.7Q63.3 -74.6 63.6 -75.2Q66.2 -79.9 69.5 -84.8Q72.8 -89.7 76.5 -93.2Q78.5 -95.1 81 -96.8Q83.6 -98.4 86.9 -98.4ZM113.4 -105Q114.3 -106.9 115.7 -108.9Q117.1 -110.9 119.2 -111Q120.9 -111.5 123.6 -111.5H124.7Q127.6 -111.5 129.5 -110.3Q131.3 -109.2 130.6 -106.2Q129.4 -100.4 128.2 -98.2Q127.1 -96.2 125.1 -93.8Q123.1 -91.3 120.8 -89.6Q116.8 -86.7 111.7 -84.8Q106.6 -82.8 101 -81.4L96 -80.2L92.2 -79.2Q91.5 -79.1 91.1 -79.5Q90.7 -79.9 90.8 -80.6L92.9 -93Q93.1 -93.8 93.9 -94Q98.3 -94.5 102.3 -95.3Q106.2 -96.2 110 -97.3ZM138.1 -56.5 144.4 -68.1Q144.8 -68.9 145.6 -68.7Q146.5 -68.5 146.6 -67.7L150.3 -12.4L144.2 -0.6Q143.8 0.1 142.9 0Q142 -0.1 142 -1.1ZM166.8 -1.5Q165 -1.5 163.6 -1.9Q162.2 -2.3 161.8 -3.5Q157.9 -2.1 153.1 -1.3Q148.3 -0.5 143.5 0Q142.9 0.1 142.5 -0.4Q142.1 -0.8 142.2 -1.4L144.3 -14.1Q144.5 -14.9 145.4 -15.1Q154.2 -15.7 159.6 -16.6Q165 -17.5 167.2 -18.6Q169.8 -20.2 170.8 -22.8Q171.3 -23.7 172.2 -23.7Q173.6 -23.7 173.6 -22Q173.6 -20.4 173.1 -19.4Q172.6 -18.4 172.1 -17.2L171.4 -15.3Q172.4 -15.4 173.2 -15.6Q174 -15.7 174.9 -15.9Q183.1 -25.5 192.2 -34.1Q193.6 -35.4 196.2 -36.5Q198.7 -37.6 201.7 -37.6Q205.4 -37.6 207.6 -34.9Q209.7 -32.4 209.7 -29.7Q209.7 -28.2 208.7 -26Q206.2 -21.1 203.1 -17.2Q200 -13.4 195.5 -10.5Q193 -8.9 190.2 -7.5Q187.3 -6.1 184.2 -5L178.5 -3.5Q175.4 -2.6 172.9 -2Q170.3 -1.5 166.8 -1.5ZM197.6 -21.8Q197.3 -23.1 196.2 -23.9Q195 -24.7 193.2 -24.7Q192.3 -24.7 191.1 -24.2Q188.7 -22.9 186.7 -21.1Q184.7 -19.2 182.8 -17.3Q186.9 -18.1 190.6 -19.1Q194.3 -20.1 197.6 -21.7ZM232.2 -38.4Q232 -38 231.4 -37.7Q226.8 -36.9 222.2 -36Q217.7 -35.1 213.1 -34.3Q212.4 -34.2 211.9 -34.8Q211.5 -35.3 211.9 -36L217.5 -47.4Q217.6 -47.6 217.9 -47.8Q218.2 -47.9 218.4 -48Q223.1 -48.8 227.6 -49.7Q232.2 -50.5 236.7 -51.4Q237.4 -51.6 237.9 -51.1Q238.4 -50.5 237.9 -49.7ZM176.5 -1.3Q176.5 1.9 178.7 3.2Q180.8 4.5 184 4.5Q186.9 4.5 189.4 4Q191.9 3.5 194.3 3Q195.7 2.7 197 2.4Q198.3 2.1 199.6 1.7Q206.6 0 212.4 -2.8L217.8 -5.5Q217.8 -6.3 217.6 -7.3Q217.3 -8.4 216.9 -9.8Q216.4 -11.5 215.9 -13Q215.5 -14.6 214.9 -16.1Q214.7 -16.6 215 -17.1L222.5 -28Q223 -28.7 223.7 -28.6Q224.4 -28.6 224.6 -27.8L226.9 -20.6Q227.3 -19.3 227.5 -18Q227.7 -16.7 227.7 -15.1Q227.7 -10.8 225.9 -6.2Q224 -1.6 221.5 1.3Q217 6.5 210.6 10.2Q204.2 13.9 196.9 16.2Q195.1 16.8 193.3 17.2Q191.5 17.6 189.7 18Q185.1 18.9 181 18.9Q175 18.9 171.4 16.9Q167.8 14.9 167.8 8.9Q167.8 7.4 168.2 5.5Q168.5 3.6 168.8 2.4Q170.4 -2.7 172.9 -7Q175.3 -11.4 178 -15.3Q178.2 -15.5 178.5 -15.6Q178.7 -15.7 179.1 -15.7Q179.4 -15.7 179.8 -15.5L179.7 -15.6Q180.7 -15.3 180.7 -14.2Q180.7 -13.8 180.6 -13.6Q178.5 -9.6 177.5 -6.4Q176.5 -3.3 176.5 -1.3Z"/></svg></span><span class="en" lang="en">My designs</span></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="tag" aria-hidden="true">Identity · Motion</span>
+    </div>
+
+    <h3 class="sub"><span class="ar">هوية حسابي على GitHub بخمسة أشكال</span><span class="en" lang="en">My GitHub identity in five looks</span></h3>
+    <p class="ar">اسمي بخط الرقعة فوق أبراج الرياض، وكل شكل له ألوانه وحركته. اسحب لتشوفها كلها.</p>
+    <p class="en" lang="en">My name in Ruqaa script over the Riyadh skyline. Each look has its own colours and motion. Swipe to see all five.</p>
+    <div class="scroller-wrap">
+      <div class="scroller" id="looks" tabindex="0" aria-label="أشكال الهوية الخمسة">
+        <figure><img src="assets/green/header.svg" width="1200" height="420" loading="lazy" alt="شكل الأخضر النيون: الاسم فوق أبراج وعماير ملونة وأضواء خضراء"><figcaption><b><span class="ar">أخضر نيون</span><span class="en" lang="en">Neon green</span></b><span dir="ltr">1 / 5</span></figcaption></figure>
+        <figure><img src="assets/neon/header.svg" width="1200" height="420" loading="lazy" alt="شكل نيون الليل: الاسم كلوحة نيون وردية فوق مدينة ليلية"><figcaption><b><span class="ar">نيون الليل</span><span class="en" lang="en">Neon night</span></b><span dir="ltr">2 / 5</span></figcaption></figure>
+        <figure><img src="assets/looks/header-gold.svg" width="1200" height="470" loading="lazy" alt="شكل أسود وذهبي: الاسم بالذهبي فوق أبراج الرياض مع شريط الشماغ"><figcaption><b><span class="ar">أسود وذهبي</span><span class="en" lang="en">Black and gold</span></b><span dir="ltr">3 / 5</span></figcaption></figure>
+        <figure><img src="assets/looks/header-najd.svg" width="1200" height="470" loading="lazy" alt="شكل نجد: بيوت طينية ونخيل وكثبان مع أبراج الرياض"><figcaption><b><span class="ar">نجد</span><span class="en" lang="en">Najd</span></b><span dir="ltr">4 / 5</span></figcaption></figure>
+        <figure><img src="assets/looks/header-khuzama.svg" width="1200" height="480" loading="lazy" alt="شكل الخزامى: ألوان الخزامى والذهبي عند الغروب"><figcaption><b><span class="ar">الخزامى</span><span class="en" lang="en">Lavender</span></b><span dir="ltr">5 / 5</span></figcaption></figure>
+      </div>
+      <div class="sc-btns">
+        <button class="btn" type="button" id="looksPrev" aria-label="الشكل السابق"><span aria-hidden="true">&#8250;</span></button>
+        <button class="btn" type="button" id="looksNext" aria-label="الشكل التالي"><span aria-hidden="true">&#8249;</span></button>
+      </div>
+    </div>
+    <p class="note"><a href="https://github.com/A00ulaziz" target="_blank" rel="noopener"><span class="ar">شوفها حيّة على حسابي في GitHub</span><span class="en" lang="en">See it live on my GitHub profile</span></a></p>
+
+    <h3 class="sub"><span class="ar">صور الحساب المتحركة</span><span class="en" lang="en">Moving profile pictures</span></h3>
+    <p class="ar">أربع صور للحساب مأخوذة من الثيمز نفسها: نفس الاسم ونفس الأبراج والألوان والحركة.</p>
+    <p class="en" lang="en">Four profile pictures taken from the themes themselves: the same name, skyline, colours and motion.</p>
+    <div class="avatars">
+      <figure><img src="assets/avatars/green.svg" width="520" height="520" loading="lazy" alt="صورة الحساب المتحركة بالأخضر النيون: الاسم ونفس أبراج الثيم داخل دائرة"><figcaption><b><span class="ar">أخضر نيون</span><span class="en" lang="en">Neon green</span></b></figcaption></figure>
+      <figure><img src="assets/avatars/neon.svg" width="520" height="520" loading="lazy" alt="صورة الحساب المتحركة بثيم النيون: الاسم ونفس أبراج الثيم داخل دائرة"><figcaption><b><span class="ar">نيون الليل</span><span class="en" lang="en">Neon night</span></b></figcaption></figure>
+      <figure><img src="assets/avatars/haybah.svg" width="520" height="520" loading="lazy" alt="صورة الحساب المتحركة بالأسود والذهبي: الاسم ونفس أبراج الثيم داخل دائرة"><figcaption><b><span class="ar">أسود وذهبي</span><span class="en" lang="en">Black and gold</span></b></figcaption></figure>
+      <figure><img src="assets/avatars/najd.svg" width="520" height="520" loading="lazy" alt="صورة الحساب المتحركة بثيم نجد: الاسم ونفس أبراج الثيم داخل دائرة"><figcaption><b><span class="ar">نجد</span><span class="en" lang="en">Najd</span></b></figcaption></figure>
+    </div>
+
+    <h3 class="sub"><span class="ar">علامة «حَرَكَة» المتحركة</span><span class="en" lang="en">The Harakah motion mark</span></h3>
+    <p class="ar">الفتحات الثلاث تنزل على الكلمة واحدة واحدة، وتحتها موجة صوت.</p>
+    <p class="en" lang="en">The three vowel marks drop onto the word one by one, over a sound wave.</p>
+    <img class="mark" data-a="harakah.svg" src="assets/green/harakah.svg" width="1200" height="300" loading="lazy" alt="علامة حَرَكَة المتحركة: الحَرَكَاتُ تُحَرِّكُ الحُرُوفَ">
+
+    <h3 class="sub"><span class="ar">تصاميم منتجع روك الرملي</span><span class="en" lang="en">Rock Sandy resort designs</span></h3>
+    <div class="quiet">
+      <p class="ar">هذي التصاميم تخص المنتجع وعملاءه، فما أعرضها هنا. أرسلها عند الطلب:</p>
+      <p class="en" lang="en">These designs belong to the resort and its clients, so they are not shown here. Available on request:</p>
+      <ul class="ar"><li>غلاف مقترح فعاليات الشركات</li><li>عقود الإيجار</li><li>بطاقات الترحيب (حجزكم مؤكد)</li><li>صور تقويم الحجوزات</li></ul>
+      <ul class="en" lang="en"><li>Corporate events proposal cover</li><li>Rental contracts</li><li>Welcome cards ("Your booking is confirmed")</li><li>Booking calendar images</li></ul>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="wrap closing" aria-label="الختام">
+    <p class="lead ar">عندك فكرة تخدم العربية، أو تصميم تبيه يطلع صح؟ <a href="#contact">كلّمني</a>.</p>
+    <p class="lead en" lang="en">Got an idea that serves Arabic, or a design you want done right? <a href="#contact">Talk to me</a>.</p>
+    <div class="foot"><img data-a="footer.svg" src="assets/green/footer.svg" width="1200" height="160" loading="lazy" alt="شُكْرًا لِزِيَارَتِكَ · Thanks for stopping by"></div>
+    <p class="fine">© 2026 <span class="ar">عبدالعزيز الأحمري</span><span class="en" lang="en">Abdulaziz Dammas</span></p>
+  </section>
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement, store=null;
+  try{store=window.localStorage}catch(e){}
+  function save(k,v){try{store&&store.setItem(k,v)}catch(e){}}
+  function load(k){try{return store&&store.getItem(k)}catch(e){return null}}
+
+  var LOOKS={green:{ar:'أخضر نيون',en:'Neon green',c:'#39FF88',bg:'#07090A'},neon:{ar:'نيون الليل',en:'Neon night',c:'#FF3FA4',bg:'#0D0719'}};
+  function setLook(look){
+    if(!LOOKS[look]) look='green';
+    root.setAttribute('data-look',look);
+    document.querySelectorAll('img[data-a]').forEach(function(im){
+      var want='assets/'+look+'/'+im.getAttribute('data-a');
+      if(im.getAttribute('src')!==want) im.setAttribute('src',want);
+    });
+    var o=LOOKS[look==='green'?'neon':'green'];
+    document.getElementById('lookAr').textContent=o.ar;
+    document.getElementById('lookEn').textContent=o.en;
+    document.getElementById('lookSwatch').style.background=o.c;
+    var tc=document.querySelector('meta[name="theme-color"]'); if(tc) tc.setAttribute('content',LOOKS[look].bg);
+  }
+  function setLang(lang){
+    root.setAttribute('lang',lang); root.setAttribute('dir',lang==='ar'?'rtl':'ltr');
+    document.title=lang==='ar'?'أعمال عبدالعزيز الأحمري':'Abdulaziz Dammas: work and CV';
+  }
+  setLook(load('az-look2')==='neon'?'neon':'green');
+  setLang(load('az-lang')==='en'?'en':'ar');
+
+  document.getElementById('lookBtn').addEventListener('click',function(){
+    var next=root.getAttribute('data-look')==='green'?'neon':'green'; setLook(next); save('az-look2',next);
+  });
+  document.getElementById('langBtn').addEventListener('click',function(){
+    var next=root.getAttribute('lang')==='ar'?'en':'ar'; setLang(next); save('az-lang',next);
+  });
+  document.getElementById('printBtn').addEventListener('click',function(){ try{window.print()}catch(e){} });
+
+  // five looks scroller: buttons and arrow keys
+  var sc=document.getElementById('looks');
+  function step(n){
+    var figs=sc.querySelectorAll('figure'), mid=sc.getBoundingClientRect().left+sc.clientWidth/2, best=0, d=1e9;
+    figs.forEach(function(f,i){var r=f.getBoundingClientRect(), x=Math.abs(r.left+r.width/2-mid); if(x<d){d=x;best=i}});
+    var t=Math.max(0,Math.min(figs.length-1,best+n));
+    figs[t].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',inline:'center',block:'nearest'});
+  }
+  document.getElementById('looksNext').addEventListener('click',function(){step(1)});
+  document.getElementById('looksPrev').addEventListener('click',function(){step(-1)});
+  sc.addEventListener('keydown',function(e){
+    var rtl=root.getAttribute('dir')==='rtl';
+    if(e.key==='ArrowLeft'){e.preventDefault();step(rtl?1:-1)}
+    if(e.key==='ArrowRight'){e.preventDefault();step(rtl?-1:1)}
+  });
+
+})();
+</script>
+</body>
+</html>
