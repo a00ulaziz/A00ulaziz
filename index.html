@@ -168,6 +168,12 @@ html[lang="en"] .state{font-family:var(--f-mono);font-size:12px;letter-spacing:.
 .state .dot.amber{background:var(--accent-2);box-shadow:0 0 10px var(--accent-2)}
 .work .more{margin-top:4px}
 
+.clips{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:20px}
+.clips figure{margin:0}
+.clips video{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);background:var(--bg-2)}
+.clips figcaption{flex-wrap:wrap;gap:0 10px}
+.clips figcaption b{white-space:nowrap}
+
 /* designs */
 .sub{margin:26px 0 6px;font-size:20px;color:var(--ink);font-weight:600}
 html[lang="ar"] .sub{font-family:var(--f-ar-head)}
@@ -186,6 +192,8 @@ html[lang="en"] .sc-btns .btn span{display:inline-block;transform:scaleX(-1)}
 .avatars figure{margin:0}
 .avatars img{width:100%;height:auto;aspect-ratio:1;border-radius:50%;border:2px solid var(--line);object-fit:cover}
 .avatars figcaption{justify-content:center;text-align:center}
+.doc{margin:0 0 18px;max-width:560px}
+.doc img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#FFFCF6}
 .quiet{border:1px dashed var(--line);border-radius:16px;padding:18px 20px;color:var(--ink-2);background:var(--bg-2)}
 .quiet ul{margin:8px 0 0;padding-inline-start:18px}
 .quiet p{margin:0}
@@ -505,6 +513,20 @@ html[lang="ar"] .print-contact{text-align:end}
           <a class="more" href="https://www.tiktok.com/@a00ulaziz" target="_blank" rel="noopener"><span class="ar">الحساب على تيك توك</span><span class="en" lang="en">The account on TikTok</span></a>
         </div>
       </article>
+    </div>
+
+    <h3 class="sub"><span class="ar">مقاطع من الشغل</span><span class="en" lang="en">Clips of the work</span></h3>
+    <p class="ar">جولة قصيرة في حَرَكَة وفي موقع روك الرملي على مقاس الجوال.</p>
+    <p class="en" lang="en">A short tour of Harakah and of the Rock Sandy site at phone size.</p>
+    <div class="clips">
+      <figure>
+        <video controls playsinline muted loop preload="none" poster="assets/clips/harakah.jpg" width="772" height="1552" aria-label="مقطع من موقع حَرَكَة: الصفحة الرئيسية ثم القلم والصوت والخط والمعلم"><source src="assets/clips/harakah.mp4" type="video/mp4"></video>
+        <figcaption><b><span class="ar">حَرَكَة</span><span class="en" lang="en">Harakah</span></b><span class="ar">جولة في الموقع الحي</span><span class="en" lang="en">A tour of the live site</span></figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline muted loop preload="none" poster="assets/clips/rock-sandy.jpg" width="780" height="1688" aria-label="مقطع من موقع منتجع روك الرملي: الصفحة الرئيسية من أولها لآخرها"><source src="assets/clips/rock-sandy.mp4" type="video/mp4"></video>
+        <figcaption><b><span class="ar">روك الرملي</span><span class="en" lang="en">Rock Sandy</span></b><span class="ar">الصفحة الرئيسية وقت الغروب</span><span class="en" lang="en">The home page at dusk</span></figcaption>
+      </figure>
     </div>
   </section>
 
