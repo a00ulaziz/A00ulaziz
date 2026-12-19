@@ -34,6 +34,9 @@ function readStoredTheme() {
 function setTheme(theme, markSelected = true) {
   const selectedTheme = themes.has(theme) ? theme : "khuzama";
   document.documentElement.dataset.theme = selectedTheme;
+  document.querySelectorAll("[data-theme-asset]").forEach((asset) => {
+    asset.src = `themes/${selectedTheme}/${asset.dataset.themeAsset}.svg`;
+  });
   themeButtons.forEach((button) => {
     button.setAttribute(
       "aria-pressed",
