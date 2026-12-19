@@ -4,7 +4,7 @@ const pages = [
   { id: "experience", href: "experience.html", label: "الخبرة", number: "٠٣" },
 ];
 
-const themes = [
+const themeOptions = [
   { id: "khuzama", label: "خزامى" },
   { id: "neon", label: "نيون" },
   { id: "najd", label: "نجد" },
@@ -24,7 +24,7 @@ document.querySelector("[data-theme-picker]").innerHTML = `
   <p class="theme-title">اختر ثيمك</p>
   <p class="theme-description">عاين الألوان، ثم أكّد اختيارك للانتقال إلى الصفحة.</p>
   <div class="theme-options" role="group" aria-label="الثيمات المتاحة">
-    ${themes.map(({ id, label }) => `
+    ${themeOptions.map(({ id, label }) => `
       <button class="theme-orb" type="button" data-theme-choice="${id}" aria-label="${label}" aria-pressed="false"></button>
     `).join("")}
   </div>
