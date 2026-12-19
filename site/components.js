@@ -4,7 +4,7 @@ const pages = [
   { id: "experience", href: "experience.html", label: "الخبرة", number: "٠٣" },
 ];
 
-const themes = [
+const themeOptions = [
   { id: "khuzama", label: "خزامى" },
   { id: "neon", label: "نيون" },
   { id: "najd", label: "نجد" },
@@ -20,11 +20,16 @@ if (!pages.some(({ id }) => id === currentPage)) {
 document.querySelector("[data-site-header]").innerHTML =
   '<a class="wordmark" href="index.html" aria-label="الصفحة الرئيسية">ع<span>.</span></a>';
 
+document.querySelector("[data-profile-art]").innerHTML = `
+  <img class="theme-header-art" data-theme-asset="header" src="themes/khuzama/header.svg" alt="غلاف تعريفي لعبدالعزيز الدمّاس" fetchpriority="high">
+  <img class="theme-tagline-art" data-theme-asset="typing" src="themes/khuzama/typing.svg" alt="أصمّم وأبني بالعربية أولًا. من مستعد أن يبني معي؟">
+`;
+
 document.querySelector("[data-theme-picker]").innerHTML = `
   <p class="theme-title">اختر ثيمك</p>
   <p class="theme-description">عاين الألوان، ثم أكّد اختيارك للانتقال إلى الصفحة.</p>
   <div class="theme-options" role="group" aria-label="الثيمات المتاحة">
-    ${themes.map(({ id, label }) => `
+    ${themeOptions.map(({ id, label }) => `
       <button class="theme-orb" type="button" data-theme-choice="${id}" aria-label="${label}" aria-pressed="false"></button>
     `).join("")}
   </div>
@@ -33,6 +38,9 @@ document.querySelector("[data-theme-picker]").innerHTML = `
   </button>
   <p class="theme-message" role="status" aria-live="polite"></p>
 `;
+
+document.querySelector("[data-footer-art]").innerHTML =
+  '<img data-theme-asset="footer" src="themes/khuzama/footer.svg" alt="شكرًا لزيارتك">';
 
 document.querySelector("[data-bottom-nav]").innerHTML = pages.map(({ id, href, label, number }) => `
   <a href="${href}"${id === currentPage ? ' aria-current="page"' : ""}>

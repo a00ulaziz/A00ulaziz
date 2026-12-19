@@ -13,48 +13,24 @@
   <body class="theme-selection-required" data-page="projects">
     <header class="topbar" data-site-header></header>
     <section class="theme-picker" aria-label="اختيار ثيم الصفحة" data-theme-picker></section>
+    <section class="profile-art" aria-label="الهوية البصرية" data-profile-art></section>
 
     <main class="page-main">
       <section class="page-intro">
-        <p class="eyebrow">أعمال مختارة</p>
-        <h1>أفكار تتحوّل<br><span>إلى منتجات.</span></h1>
-        <p class="lead">أعمل على مشاريع في اللغة العربية والمنتجات الرقمية. اختر مشروعًا لمعرفة المزيد.</p>
+        <h1 class="visually-hidden">المشاريع التي أعمل عليها</h1>
+        <img class="section-heading-art" data-theme-asset="section-building" src="themes/khuzama/section-building.svg" alt="ما أعمل عليه">
       </section>
 
-      <section class="project-list" aria-label="المشاريع">
-        <article class="project-card project-featured">
-          <div class="project-heading"><span class="project-number">01</span><span class="status">قيد التطوير</span></div>
-          <h2>حَرَكَة</h2>
-          <p>منصة للذكاء اللغوي العربي، تستكشف كيف يمكن للتقنية أن تجعل التعامل مع العربية أكثر ثراءً.</p>
-          <span class="project-type">لغة عربية · ذكاء لغوي</span>
-        </article>
-        <article class="project-card">
-          <div class="project-heading"><span class="project-number">02</span><span class="status status-public">مفتوح المصدر</span></div>
-          <h2>الخوارزمي</h2>
-          <p>أدوات لتحليل النصوص العربية ومشاعرها.</p>
-          <a class="text-link" href="https://github.com/a00ulaziz/al-khawarizmi">استكشف المشروع <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project-card">
-          <div class="project-heading"><span class="project-number">03</span><span class="status status-public">مفتوح المصدر</span></div>
-          <h2>Spark Pipeline</h2>
-          <p>خطّ بيانات صغير يعمل عبر GitHub Actions.</p>
-          <a class="text-link" href="https://github.com/a00ulaziz/spark-pipeline">استكشف المشروع <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project-card">
-          <div class="project-heading"><span class="project-number">04</span><span class="status">فكرة أولية</span></div>
-          <h2>دَمَّاس</h2>
-          <p>تصوّر لخدمة رؤى استثمارية عقارية في المملكة العربية السعودية.</p>
-          <span class="project-type">عقار · منتجات رقمية</span>
-        </article>
-        <article class="project-card">
-          <div class="project-heading"><span class="project-number">05</span><span class="status">قيد التطوير</span></div>
-          <h2>رُوك الرَّمْلِيّ</h2>
-          <p>موقع ثنائي اللغة لمنتجع ومخيّم، يقدّم تفاصيل التجربة بوضوح.</p>
-          <span class="project-type">تصميم منتجات · موقع ثنائي اللغة</span>
-        </article>
+      <section class="project-art-grid" aria-label="المشاريع">
+        <figure class="project-art-card"><img data-theme-asset="card-harakah" src="themes/khuzama/card-harakah.svg" alt="حَرَكَة: تطبيق لتعلّم العربية، قيد التطوير، خاص." loading="lazy"></figure>
+        <figure class="project-art-card"><img data-theme-asset="card-dammas" src="themes/khuzama/card-dammas.svg" alt="دَمَّاس: رؤى استثمارية عقارية في السعودية، فكرة أولية خاصة." loading="lazy"></figure>
+        <a class="project-art-card" href="https://github.com/a00ulaziz/al-khawarizmi" aria-label="مشروع الخوارزمي على GitHub"><img data-theme-asset="card-khawarizmi" src="themes/khuzama/card-khawarizmi.svg" alt="" loading="lazy"></a>
+        <a class="project-art-card" href="https://github.com/a00ulaziz/spark-pipeline" aria-label="مشروع Spark Pipeline على GitHub"><img data-theme-asset="card-spark" src="themes/khuzama/card-spark.svg" alt="" loading="lazy"></a>
+        <figure class="project-art-card project-art-card-wide"><img data-theme-asset="card-rocksandy" src="themes/khuzama/card-rocksandy.svg" alt="رُوك الرَّمْلِيّ: موقع ثنائي اللغة لمنتجع ومخيّم، قيد التطوير." loading="lazy"></figure>
       </section>
     </main>
 
+    <div class="footer-art" data-footer-art></div>
     <footer class="footer" data-site-footer></footer>
     <nav class="bottom-nav" aria-label="التنقل بين الصفحات" data-bottom-nav></nav>
   </body>
